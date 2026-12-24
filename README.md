@@ -4,7 +4,7 @@ A cozy pixel-art survival game about keeping a family together. Your mom is ill,
 
 ### [▶ Play it in your browser](https://cara-notte.github.io/HOTO-Home-for-Tomorrow/)
 
-![The opened journal on the title screen](docs/screenshots/menu.png)
+![The title screen, with the journal, the cottage and the garden](docs/screenshots/title.png)
 
 ## Play
 
@@ -26,10 +26,15 @@ The Windows and Android downloads are on the [Releases page](../../releases/late
 - **Three difficulties**, two playable characters, and an illustrated opening and endings.
 - **Eight languages**: English, Bahasa Indonesia, 简体中文, Español, 日本語, 한국어, Русский and Português.
 
+## Screenshots
+
 | | |
 | --- | --- |
-| ![The family home](docs/screenshots/interior.png) | ![The town merchant](docs/screenshots/shop.png) |
-| ![Choosing a character](docs/screenshots/choice.png) | ![A winning ending](docs/screenshots/victory.png) |
+| ![The repaired cottage on a sunny morning](docs/screenshots/cottage.png)<br>Your cottage, fully repaired | ![Home in the evening, with the fire lit](docs/screenshots/home.png)<br>Evenings by the fire |
+| ![The beach and pier](docs/screenshots/beach.png)<br>The beach, where you fish | ![The edge of the forest](docs/screenshots/forest.png)<br>The forest, full of wildlife |
+| ![The town market in the afternoon](docs/screenshots/market.png)<br>The town market | ![The town at sunset](docs/screenshots/town.png)<br>Sunset over the shops |
+| ![The beach at night with an owl and fireflies](docs/screenshots/beachnight.png)<br>Fireflies and an owl at night | ![The cottage by moonlight](docs/screenshots/villagenight.png)<br>Home by moonlight |
+| ![Choosing a character](docs/screenshots/choice.png)<br>Choose who you play | ![A winning ending](docs/screenshots/victory.png)<br>One of the endings |
 
 On a phone:
 
