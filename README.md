@@ -2,7 +2,7 @@
 
 A cozy pixel-art survival game about keeping a family together. Your mom is ill, the cottage is falling apart and the bills are due. Gather, trade, cook and care for her, one day at a time.
 
-### [▶ Play it in your browser](https://cara-notte.github.io/hoto-home-for-tomorrow/)
+### [▶ Play it in your browser](https://cara-notte.github.io/HOTO-Home-for-Tomorrow/)
 
 ![The opened journal on the title screen](docs/screenshots/menu.png)
 
@@ -14,7 +14,7 @@ The Windows and Android downloads are on the [Releases page](../../releases/late
 | --- | --- |
 | **Windows** | Extract the ZIP and open `HOTO.exe`. Keep the files beside it. |
 | **Android** | Download `HOTO-Android.apk` on your phone and open it. Android asks you to allow the install. |
-| **Web** | [Play it now](https://cara-notte.github.io/hoto-home-for-tomorrow/). Nothing to install. |
+| **Web** | [Play it now](https://cara-notte.github.io/HOTO-Home-for-Tomorrow/). Nothing to install. |
 
 ## The game
 

@@ -153,7 +153,7 @@ const together=list=>Promise.all(list.map(f=>f()))
     await together([
       ()=>session('interrupted scenery download',async g=>{await g.resume();assert(g.failed()>2);return {attempts:g.failed()}},{save:at(),before:failFirst('**/art/home.bin*',2)}),
       ()=>session('damaged scenery download',async g=>{await g.resume();assert(g.failed()>1);return {attempts:g.failed()}},{save:at(),before:failFirst('**/art/base.bin*',1,'corrupt')}),
-      ()=>session('interrupted engine download',async g=>{await g.resume();assert(g.failed()>2);return {attempts:g.failed()}},{save:at(),before:failFirst('**/engine-start.wasm.br*',2)}),
+      ()=>session('interrupted engine download',async g=>{await g.resume();assert(g.failed()>2);return {attempts:g.failed()}},{save:at(),before:failFirst('**/engine-start.wasm*',2)}),
       ()=>session('interrupted deferred engine and sounds',async g=>{
         await g.resume();await g.p.waitForFunction(()=>HotoPreview.complete&&HotoPreview.sounds,null,{timeout:60000});assert(g.failed()>=6);return {attempts:g.failed()}
       },{save:at(),before:failFirst(/engine-later|parts\//,5)}),
