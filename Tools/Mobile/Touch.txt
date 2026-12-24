@@ -1,0 +1,15 @@
+Tap the market prompt.|Ketuk tombol pasar.|点击市场提示。|Toca el mercado.|市場の表示をタップ。|시장 버튼을 눌러요.|Нажми кнопку рынка.|Toque no mercado.
+Tap the clinic prompt. It normally opens at #.|Ketuk klinik. Biasanya buka pukul {0}.|点击诊所提示。平时 {0} 开门。|Toca la clínica. Normalmente abre a las {0}.|診療所をタップ。通常は{0}に開くよ。|진료소 버튼을 눌러요. 원래는 {0}에 열어요.|Нажми кнопку клиники. Обычно она открыта с {0}.|Toque na clínica. Normalmente abre às {0}.
+Tap Talk to Loan Shark.|Ketuk Bicara dengan rentenir.|点击「与放贷人交谈」。|Toca Hablar con el usurero.|「高利貸しと話す」をタップ。|사채업자와 대화하기를 눌러요.|Нажми «Поговорить с ростовщиком».|Toque em Falar com o agiota.
+Tap the door prompt to go inside.|Ketuk pintu untuk masuk.|点击门口提示进屋。|Toca la puerta para entrar.|ドアの表示をタップして入ろう。|문 버튼을 눌러 들어가요.|Нажми кнопку у двери, чтобы войти.|Toque na porta para entrar.
+Tap the house prompt.|Ketuk tombol rumah.|点击房屋提示。|Toca la casa.|家の表示をタップ。|집 버튼을 눌러요.|Нажми кнопку дома.|Toque na casa.
+Tap Care for Mom.|Ketuk Rawat Ibu.|点击「照顾妈妈」。|Toca Cuidar a mamá.|「看病する」をタップ。|엄마 돌보기를 눌러요.|Нажми «Помочь маме».|Toque em Cuidar da mamãe.
+Tap Go outside.|Ketuk Keluar.|点击「出门」。|Toca Salir.|「外へ出る」をタップ。|밖으로 나가기를 눌러요.|Нажми «Выйти».|Toque em Sair.
+Tap Chop wood. Rest in your bed to recover energy.|Ketuk Tebang. Tidur di rumah memulihkan tenaga.|点击「砍木头」。回家睡觉能恢复体力。|Toca Talar. Duerme en tu cama para reponer energía.|「木を切る」をタップ。ベッドで眠ると体力が戻るよ。|나무 베기를 눌러요. 침대에서 자면 기력이 회복돼요.|Нажми «Рубить». Сон в кровати вернёт силы.|Toque em Cortar. Durma na cama para recuperar energia.
+Walk left to Mom's bed. Tap the floor to move.|Ke ranjang Ibu di kiri. Ketuk lantai untuk berjalan.|轻触地面，走到左边妈妈的床前。|Ve a la cama de mamá a la izquierda. Toca el suelo para moverte.|床をタップして左のお母さんのベッドへ。|바닥을 눌러 왼쪽 엄마 침대로 가요.|Иди к маме налево. Нажимай на пол, чтобы идти.|Vá até a cama à esquerda. Toque no chão para andar.
+Tap the bag button to open your bag.|Ketuk tombol tas untuk membuka tas.|点击背包按钮打开背包。|Toca el botón de la bolsa para abrirla.|バッグのボタンをタップして開こう。|가방 버튼을 눌러 가방을 열어요.|Открой сумку значком сумки.|Toque no botão da bolsa para abri-la.
+Tap the ground where you want to go.|Ketuk tanah ke arah tujuanmu.|点击地面前往想去的地方。|Toca el suelo adonde quieras ir.|行きたい場所の地面をタップ。|가고 싶은 곳의 땅을 누르세요.|Нажми на землю там, куда хочешь пойти.|Toque no chão aonde quer ir.
+Move close and tap the prompt. Check time and energy first.|Dekati lalu ketuk perintah. Cek waktu dan tenaga.|靠近后点击提示。先确认时间和体力。|Acércate y toca el aviso. Revisa la hora y la energía.|近づいて表示をタップ。時間と体力を確認しよう。|다가가 안내를 눌러요. 시간과 기력도 확인해요.|Подойди и нажми подсказку. Следи за временем и силами.|Chegue perto e toque no aviso. Confira a hora e a energia.
+Tap the bag to see your supplies and eat a meal.|Ketuk tas untuk melihat bekal dan makan.|点击背包查看物资、吃饭。|Toca la bolsa para ver tus recursos y comer.|バッグをタップして持ち物の確認や食事ができるよ。|가방을 눌러 물품을 확인하고 식사해요.|Нажми на сумку, чтобы проверить запасы и поесть.|Toque na bolsa para ver itens e comer.
+Tap pause or use your back button.|Ketuk jeda atau pakai tombol kembali.|点击暂停或使用返回键。|Toca pausa o usa el botón Atrás.|一時停止か戻るボタンを使おう。|일시정지나 뒤로 버튼을 눌러요.|Нажми паузу или кнопку «Назад».|Toque em pausa ou use o botão voltar.
+Tap|Ketuk|点击|Toca|タップ|누르기|Нажми|Toque

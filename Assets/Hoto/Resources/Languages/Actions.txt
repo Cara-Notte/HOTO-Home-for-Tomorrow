@@ -1,0 +1,52 @@
+Paying the mortgage|Membayar KPR|偿还房贷中|Pagando hipoteca|住宅ローン返済中|주택 대출 상환 중|Выплата ипотеки|Pagando hipoteca
+Paying the loan shark|Membayar rentenir|偿还高利贷中|Pagando al usurero|借金返済中|사채 상환 중|Возврат долга|Pagando o agiota
+Chopping wood|Menebang kayu|正在砍木头|Talando|伐採中|벌목 중|Рубка дров|Cortando madeira
+Fishing the shallows|Memancing|正在钓鱼|Pescando|釣り中|낚시 중|Рыбалка|Pescando
+Resting|Beristirahat|休息中|Descansando|休憩中|쉬는 중|Отдых|Descansando
+Sleeping until morning|Tidur hingga pagi|一觉到天亮|Durmiendo|就寝中|자는 중|Сон до утра|Dormindo
+Cooking|Memasak|烹饪中|Cocinando|料理中|요리 중|Готовка|Cozinhando
+Eating|Makan|吃饭中|Comiendo|食事中|식사 중|Еда|Comendo
+Helping at the stall|Membantu di kios|正在打工|Trabajando|仕事中|근무 중|Работа|Trabalhando
+Preparing Mom's meals|Menyiapkan makanan Ibu|给妈妈准备餐食|Preparando comida|食事の準備中|엄마 식사 준비 중|Готовим еду для мамы|Preparando a comida
+Preparing Mom's medicine|Menyiapkan obat Ibu|给妈妈准备药|Preparando medicina|薬の準備中|엄마 약 준비 중|Готовим лекарство|Preparando o remédio
+Improving your home|Memperbaiki rumah|正在修缮房屋|Reparando la casa|修理中|집 수리 중|Ремонт дома|Reformando a casa
+A hopeful visit to the clinic|Berobat di klinik|去诊所治疗|En la clínica|診療所で治療中|진료소에서 치료 중|Визит в клинику|Consulta na clínica
+Mom has eaten.|Ibu sudah makan.|妈妈吃过饭了。|Mamá ha comido.|食事を届けたよ。|엄마가 식사하셨어요.|Мама поела.|A mamãe já comeu.
+Medicine given.|Obat sudah diberikan.|喂过药了。|Medicina administrada.|薬をあげたよ。|약을 드렸어요.|Лекарство принято.|Remédio dado.
+That feels better.|Sudah lebih baik.|好多了。|Mucho mejor.|元気が出た。|한결 나아졌어요.|Так лучше.|Bem melhor.
+Thank you for the help.|Terima kasih atas bantuannya.|谢谢帮忙。|Gracias por la ayuda.|助かったよ。|도와줘서 고마워요.|Спасибо за помощь.|Agradeço a ajuda.
+A new morning.|Pagi baru.|新的一天。|Un nuevo día.|新しい朝。|새 아침이에요.|Новое утро.|Um novo dia.
+Ready to carry on.|Siap melanjutkan.|可以继续了。|Todo listo para seguir.|また頑張れる。|다시 힘이 나요.|Можно продолжать.|Vamos continuar.
+Home feels a little safer.|Rumah terasa lebih aman.|家里更安全了。|La casa es más segura.|家が少し安全になった。|집이 더 안전해졌어요.|Дома стало безопаснее.|A casa está mais segura.
+Mom is well again.|Ibu sembuh.|妈妈康复了。|Mamá está bien.|お母さんが元気になった。|엄마가 나으셨어요.|Мама выздоровела.|Mamãe melhorou.
+Sleep until # tomorrow.|Tidur sampai besok pukul {0}.|睡到明天 {0}。|Dormir hasta mañana a las {0}.|明日の{0}まで眠る。|내일 {0}까지 자요.|Спать до {0} завтра.|Dormir até amanhã às {0}.
+Sleep until # today.|Tidur sampai pukul {0}.|睡到今天 {0}。|Dormir hasta las {0}.|今日の{0}まで眠る。|오늘 {0}까지 자요.|Спать до {0} сегодня.|Dormir até as {0}.
+Not enough coins.|Koin tidak cukup.|金币不足。|Faltan monedas.|コイン不足。|동전이 부족해요.|Не хватает монет.|Faltam moedas.
+Not enough coins. Gather resources or help at the town stall.|Koin kurang. Cari bahan atau bekerja.|金币不足。采集物资或去镇上打工吧。|Faltan monedas. Recolecta o trabaja.|コイン不足。素材を集めるか働こう。|동전이 부족해요. 채집하거나 일해요.|Мало монет. Собирай ресурсы или работай.|Faltam moedas. Colete ou trabalhe.
+You don't have that quantity in your bag.|Isi tas tidak cukup.|背包里没有这么多。|No hay suficiente en la bolsa.|バッグの中身が足りない。|가방에 충분하지 않아요.|В сумке столько нет.|Não há o suficiente na bolsa.
+Not enough room in your bag.|Tas tidak cukup luas.|背包空间不足。|No cabe en la bolsa.|バッグの空きが足りない。|가방 공간이 부족해요.|Нет места в сумке.|Sem espaço na bolsa.
+Trees need to regrow. Available again tomorrow.|Pohon tumbuh lagi besok.|树木明天再生。|Los árboles vuelven mañana.|明日また木を切ろう。|내일 나무가 다시 자라요.|Деревья отрастут завтра.|As árvores voltam amanhã.
+The fishing spot renews tomorrow.|Ikan kembali besok.|明天才能再钓鱼。|Vuelve a pescar mañana.|明日また釣ろう。|내일 다시 낚시해요.|Рыба вернётся завтра.|Volte a pescar amanhã.
+All shifts finished. Return tomorrow.|Kerja selesai. Kembali besok.|今天的班上完了。明天再来。|Turnos agotados. Vuelve mañana.|今日の仕事は終了。また明日。|오늘 근무 끝. 내일 다시 오세요.|Смен больше нет. Приходи завтра.|Turnos esgotados. Volte amanhã.
+You need fish and wood in your bag.|Perlu ikan dan kayu di tas.|背包里需要有鱼和木材。|Necesitas pescado y madera.|魚と木材が必要。|생선과 목재가 필요해요.|Нужны рыба и дрова.|Precisa de peixe e madeira.
+You are already full.|Kamu sudah kenyang.|已经吃饱了。|Ya has comido bastante.|お腹いっぱい。|이미 배불러요.|Ты уже сыт.|Você já comeu.
+Your energy is full.|Tenagamu penuh.|体力已满。|Energía al máximo.|体力は満タン。|기력이 가득해요.|Силы полны.|Energia cheia.
+Mom already has a full day of meals prepared.|Makanan Ibu cukup untuk sehari.|妈妈一天的饭已备好。|Mamá tiene comida para todo el día.|一日分の食事は準備済み。|하루치 식사가 준비됐어요.|Еды для мамы хватит на день.|Comida pronta para o dia todo.
+Mom already has a full day of medicine prepared.|Obat Ibu cukup untuk sehari.|妈妈一天的药已备好。|Mamá tiene medicina para todo el día.|一日分の薬は準備済み。|하루치 약이 준비됐어요.|Лекарства хватит на день.|Remédio pronto para o dia todo.
+Your home is already adequate.|Rumah sudah layak.|房屋已修好。|Casa ya reparada.|家は修理済み。|집 수리가 끝났어요.|Дом уже в порядке.|A casa já está pronta.
+Treatment is complete. Mom is cured.|Ibu sudah sembuh.|治疗完成，妈妈已康复。|Mamá ya está sana.|治療は完了したよ。|엄마가 완치됐어요.|Мама уже здорова.|Mamãe já está curada.
+Per use|Tiap pakai|每次使用|Por uso|１回あたり|사용당|За раз|Por uso
+Fully upgraded.|Sudah maksimal.|已升至满级。|Nivel máximo.|最大レベル。|최고 등급이에요.|Высший уровень.|Nível máximo.
+This tool is fully upgraded.|Alat sudah maksimal.|工具已满级。|Herramienta al máximo.|道具は最大レベル。|도구가 최고 등급이에요.|Улучшено до предела.|Ferramenta no máximo.
+Upgrade # of #|Peningkatan {0}/{1}|升级 {0}/{1}|Mejora {0}/{1}|強化 {0}/{1}|강화 {0}/{1}|Улучшение {0}/{1}|Melhoria {0}/{1}
+Upgrade Stove|Tingkatkan kompor|升级炉灶|Mejorar estufa|かまどを強化|화덕 강화|Улучшить печь|Melhorar fogão
+Upgrade Fishing Rod|Tingkatkan pancing|升级鱼竿|Mejorar caña|釣り竿を強化|낚싯대 강화|Улучшить удочку|Melhorar vara
+Upgrade Axe|Tingkatkan kapak|升级斧头|Mejorar hacha|斧を強化|도끼 강화|Улучшить топор|Melhorar machado
+Work hard for me every day, little one, and I'll give you a deal on your upgrades.|Rajin bekerja setiap hari, nanti kuberi diskon.|每天都来努力工作，我就给你升级打折。|Trabaja a diario y te rebajaré las mejoras.|毎日働いてくれたら強化を安くするよ。|매일 열심히 일하면 강화 비용을 깎아 줄게.|Работай каждый день, и дам скидку на улучшения.|Trabalhe todo dia e darei desconto nas melhorias.
+You've done right by me, kid. I'll give you my best prices.|Kerjamu bagus. Ini harga terbaikku.|干得好，给你最优惠的价格。|Buen trabajo. Te daré mi mejor precio.|頑張ったね。安くしておくよ。|잘했어. 가장 싸게 해 줄게.|Молодец. Для тебя лучшие цены.|Bom trabalho. Faço meu melhor preço.
+Actions left today|aksi tersisa|剩余次数|acciones hoy|残り回数|남은 횟수|действий осталось|ações hoje
+Renewed at midnight|Pulih tengah malam|午夜刷新|Vuelve a medianoche|深夜に回復|자정에 회복|Снова в полночь|Renova à meia-noite
+Recovery|Pemulihan|恢复|Recuperación|回復|회복|Восстановление|Recuperação
+Shift left today|giliran tersisa|剩余班次|turno hoy|残りの仕事|남은 근무|смена сегодня|turno hoje
+Shifts left today|giliran tersisa|剩余班次|turnos hoy|残りの仕事|남은 근무|смен сегодня|turnos hoje
+Finished today / renews at midnight|Selesai, mulai lagi tengah malam|已结束，午夜刷新|Vuelve a medianoche|深夜に再開|자정에 초기화|Снова в полночь|Volte à meia-noite

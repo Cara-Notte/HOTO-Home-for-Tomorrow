@@ -1,0 +1,49 @@
+Talk to Mom|Bicara dengan Ibu|和妈妈聊天|Hablar con mamá|お母さんと話す|엄마와 대화|Поговорить с мамой|Falar com a mamãe
+Help at the Stall|Bantu di kios|在摊位帮忙|Ayudar en el puesto|屋台を手伝う|가게 돕기|Помочь в лавке|Ajudar na banca
+Eat a meal|Makan|吃饭|Comer|食べる|식사하기|Поесть|Comer
+Give Mom a Meal|Beri Ibu makan|给妈妈送饭|Dar de comer a mamá|お母さんに食事を渡す|엄마에게 식사 드리기|Покормить маму|Alimentar a mamãe
+Upgrade House|Perbaiki rumah|修缮房屋|Mejorar la casa|家を修理する|집 수리|Улучшить дом|Melhorar a casa
+Buy Meals|Beli makanan|购买食物|Comprar comida|料理を買う|음식 구매|Купить еду|Comprar comida
+Buy Wood|Beli kayu|购买木材|Comprar madera|木材を買う|목재 구매|Купить дерево|Comprar madeira
+Buy Fish|Beli ikan|买鱼|Comprar pescado|魚を買う|생선 구매|Купить рыбу|Comprar peixe
+Buy Medicine|Beli obat|买药|Comprar medicina|薬を買う|약 구매|Купить лекарство|Comprar remédio
+Sell Wood|Jual kayu|出售木材|Vender madera|木材を売る|목재 판매|Продать дерево|Vender madeira
+Sell Fish|Jual ikan|卖鱼|Vender pescado|魚を売る|생선 판매|Продать рыбу|Vender peixe
+Sell Meals|Jual makanan|出售食物|Vender comida|料理を売る|음식 판매|Продать еду|Vender comida
+Deposit into savings|Setor ke tabungan|存入银行|Ingresar ahorros|預け入れる|예금하기|Пополнить вклад|Depositar na poupança
+Withdraw from savings|Tarik tabungan|取出存款|Retirar ahorros|引き出す|출금하기|Снять со счёта|Sacar da poupança
+Take out a loan|Pinjam uang|贷款|Pedir préstamo|借り入れる|대출받기|Взять кредит|Pedir empréstimo
+Repay your loan|Bayar pinjaman|偿还贷款|Devolver préstamo|返済する|대출 상환|Погасить кредит|Pagar empréstimo
+The total below includes all items.|Total di bawah mencakup semua barang.|总价包含所有物品。|El total incluye todos los artículos.|合計は全品分の金額です。|전체 물품의 합계예요.|Итого за все товары.|O total inclui todos os itens.
+Check the cost, then confirm your choice.|Periksa biaya lalu konfirmasi.|核对费用后确认。|Revisa el coste y confirma.|費用を確認して決定しよう。|비용을 확인하고 결정하세요.|Проверьте цену и подтвердите выбор.|Confira o preço e confirme.
+Review the costs below before confirming.|Periksa biaya sebelum konfirmasi.|确认前请核对下方费用。|Revisa los costes antes de confirmar.|決定する前に費用を確認しよう。|확인 전에 비용을 살펴보세요.|Проверьте стоимость перед оплатой.|Confira os custos antes de confirmar.
+Enter a positive coin amount.|Masukkan jumlah koin di atas nol.|请输入大于零的金额。|Introduce una cantidad mayor que cero.|金額は1以上で入力してください。|0보다 큰 금액을 입력하세요.|Введите сумму больше нуля.|Digite um valor maior que zero.
+Your savings account is open.|Tabungan sudah dibuka.|储蓄账户已开通。|Tu cuenta de ahorros está abierta.|貯金口座を開設しました。|저축 계좌를 개설했어요.|Счёт открыт.|Sua conta poupança foi aberta.
+Pay off your balance before upgrading your card.|Lunasi utang sebelum meningkatkan kartu.|请先还清欠款再升级卡片。|Paga el saldo antes de mejorar la tarjeta.|カードの変更前に完済してください。|카드 승급 전에 잔액을 갚으세요.|Погасите долг перед улучшением карты.|Quite a dívida antes de melhorar o cartão.
+Sorry, you must be 18 or older to get a credit card.|Maaf, kartu kredit untuk usia 18 tahun ke atas.|抱歉，须年满18岁才能办信用卡。|Debes tener al menos 18 años para solicitar una tarjeta.|クレジットカードの申込は18歳以上です。|신용카드는 만 18세부터 신청할 수 있어요.|Кредитную карту можно оформить с 18 лет.|É preciso ter 18 anos ou mais para obter o cartão.
+Blue card approved! Limit # coins.|Kartu biru disetujui! Batas {0} koin.|蓝卡申请通过！额度{0}枚。|¡Tarjeta azul aprobada! Límite de {0} monedas.|青カード発行！限度額は{0}枚。|블루 카드 승인! 한도 {0}코인.|Синяя карта одобрена! Лимит — {0} мон.|Cartão azul aprovado! Limite de {0} moedas.
+Gold card approved! Limit # coins.|Kartu emas disetujui! Batas {0} koin.|金卡申请通过！额度{0}枚。|¡Tarjeta dorada aprobada! Límite de {0} monedas.|ゴールドカード発行！限度額は{0}枚。|골드 카드 승인! 한도 {0}코인.|Золотая карта одобрена! Лимит — {0} мон.|Cartão dourado aprovado! Limite de {0} moedas.
+Black card approved! Limit # coins.|Kartu hitam disetujui! Batas {0} koin.|黑卡申请通过！额度{0}枚。|¡Tarjeta negra aprobada! Límite de {0} monedas.|ブラックカード発行！限度額は{0}枚。|블랙 카드 승인! 한도 {0}코인.|Чёрная карта одобрена! Лимит — {0} мон.|Cartão preto aprovado! Limite de {0} moedas.
+Open a savings account first.|Buka tabungan dulu.|请先开通储蓄账户。|Abre primero una cuenta de ahorros.|まず貯金口座を開こう。|저축 계좌부터 만드세요.|Сначала откройте счёт.|Abra uma conta poupança primeiro.
+Sign up for a credit card first.|Ajukan kartu kredit dulu.|请先办信用卡。|Solicita primero una tarjeta de crédito.|先にカードを申し込もう。|신용카드부터 신청하세요.|Сначала оформите карту.|Peça um cartão primeiro.
+The loan shark wants the full balance.|Rentenir menuntut pelunasan.|放贷人要一次还清。|El prestamista exige el pago completo.|金貸しは一括返済を求めている。|사채업자가 전액을 요구해요.|Ростовщик требует всю сумму.|O agiota exige o valor total.
+Pay one installment or the full balance.|Bayar satu cicilan atau lunasi.|请付一期或全部付清。|Paga una cuota o el saldo total.|分割1回分か全額を支払おう。|한 회분이나 전액을 내세요.|Внесите один платёж или всю сумму.|Pague uma parcela ou o total.
+You don't have that many coins on hand.|Koin di dompet kurang.|随身金币不足。|No llevas suficientes monedas.|手持ちのお金が足りない。|가진 동전이 부족해요.|В кошельке мало монет.|Faltam moedas na carteira.
+You don't have that many coins in savings.|Saldo tabungan kurang.|存款不足。|No tienes suficientes ahorros.|貯金が足りない。|예금이 부족해요.|На счёте мало монет.|Saldo insuficiente na poupança.
+Clear your overdue debt before borrowing again.|Lunasi tunggakan sebelum meminjam lagi.|先还清逾期欠款再借钱。|Paga la deuda vencida antes de volver a pedir prestado.|延滞分を完済してから借りよう。|연체금을 갚은 뒤 다시 빌리세요.|Сначала погасите просроченный долг.|Quite a dívida vencida antes de pedir outro empréstimo.
+You have no loan to repay.|Tidak ada pinjaman.|没有待还贷款。|No debes ningún préstamo.|返済する借金はない。|갚을 대출이 없어요.|Нет долга для погашения.|Não há empréstimo a pagar.
+Available credit is # coins.|Sisa kredit {0} koin.|可用额度为{0}枚。|Crédito disponible de {0} monedas.|利用可能額は{0}枚。|남은 한도는 {0}코인이에요.|Доступно {0} мон.|Crédito disponível de {0} moedas.
+Remaining balance is # coins.|Sisa utang {0} koin.|还欠{0}枚。|Quedan {0} monedas por pagar.|残高は{0}枚。|잔액은 {0}코인이에요.|Осталось {0} мон.|Saldo restante de {0} moedas.
+Only # coins left to pay.|Tinggal {0} koin lagi.|只需再付{0}枚。|Solo faltan {0} monedas.|あと{0}枚で完済。|{0}코인만 더 내면 돼요.|Осталось всего {0} мон.|Faltam só {0} moedas.
+Move # coins to savings.|Simpan {0} koin.|存入{0}枚金币。|Depositar {0} monedas.|{0}枚を預ける。|{0}코인 입금.|Внести {0} мон. на счёт.|Depositar {0} moedas.
+Move # coins to your wallet.|Tarik {0} koin.|取出{0}枚金币。|Retirar {0} monedas.|{0}枚を引き出す。|{0}코인 출금.|Снять {0} мон. со счёта.|Sacar {0} moedas.
+Pay # coins toward your loan.|Bayar pinjaman {0} koin.|偿还{0}枚金币。|Pagar {0} monedas del préstamo.|{0}枚を返済。|{0}코인 상환.|Погасить {0} мон. долга.|Abater {0} moedas da dívida.
+Paid # coins.|Membayar {0} koin.|已支付{0}枚。|Pagaste {0} monedas.|{0}枚支払った。|{0}코인 지불.|Уплачено {0} мон.|Pagamento de {0} moedas.
+Deposited # coins.|Menyetor {0} koin.|已存入{0}枚。|Depositaste {0} monedas.|{0}枚預けた。|{0}코인 입금.|Внесено {0} мон.|Depósito de {0} moedas.
+Withdrew # coins.|Menarik {0} koin.|已取出{0}枚。|Retiraste {0} monedas.|{0}枚引き出した。|{0}코인 출금.|Снято {0} мон.|Saque de {0} moedas.
+Borrowed # coins.|Meminjam {0} koin.|已借入{0}枚。|Pediste {0} monedas.|{0}枚借りた。|{0}코인 대출.|Взято {0} мон. в кредит.|Empréstimo de {0} moedas.
+Repaid # coins.|Mengembalikan {0} koin.|已偿还{0}枚。|Devolviste {0} monedas.|{0}枚返済した。|{0}코인 상환.|Возвращено {0} мон.|Quitação de {0} moedas.
+Loan cleared. New credit limit # coins.|Lunas. Batas kredit baru {0} koin.|贷款已还清，新额度为{0}枚。|Préstamo saldado. Nuevo límite de {0} monedas.|完済した。新しい限度額は{0}枚。|상환 완료. 새 한도는 {0}코인이에요.|Кредит погашен. Новый лимит — {0} мон.|Dívida quitada. Novo limite de {0} moedas.
+Your household has been restored. The clock continues while you explore.|Permainan dipulihkan. Waktu berjalan saat kamu menjelajah.|已读档。探索时，时间也在流逝。|Partida restaurada. El tiempo pasa mientras exploras.|再開しました。探索中も時間は進みます。|게임을 불러왔어요. 탐험 중에도 시간은 흘러요.|Игра загружена. Во время прогулок время идёт.|Jogo restaurado. O tempo passa enquanto você explora.
+Save failed|Gagal menyimpan|保存失败|Error al guardar|保存失敗|저장 실패|Ошибка сохранения|Erro ao salvar
+Your previous save was kept|Simpanan lama tetap ada|已保留旧存档|Se conservó la partida anterior|以前のセーブは残っています|이전 저장은 유지돼요|Старое сохранение осталось|O jogo anterior foi mantido

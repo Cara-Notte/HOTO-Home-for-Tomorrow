@@ -1,0 +1,40 @@
+You|Kamu|你|Tú|自分|나|Вы|Você
+Pause|Jeda|暂停|Pausa|一時停止|일시 정지|Пауза|Pausa
+Free|Gratis|免费|Gratis|無料|무료|Бесплатно|Grátis
+Nothing.|Tidak ada.|没事。|Nada.|何でもない。|아무것도요.|Ничего.|Nada.
+Get lost then!|Kalau begitu pergi!|那就快滚！|¡Pues lárgate!|なら失せろ！|그럼 꺼져!|Тогда проваливай!|Então caia fora!
+Fishing spot|Tempat memancing|钓鱼点|Zona de pesca|釣り場|낚시터|Место для рыбалки|Ponto de pesca
+Forest|Hutan|森林|Bosque|森|숲|Лес|Floresta
+Beach|Pantai|海滩|Playa|浜辺|해변|Пляж|Praia
+Town|Kota|小镇|Pueblo|町|마을|Город|Vila
+Supplies|Persediaan|物资|Suministros|物資|물자|Припасы|Suprimentos
+Mom's treatment|Pengobatan Ibu|妈妈的治疗|Tratamiento de mamá|母の治療|엄마 치료|Лечение мамы|Tratamento da mamãe
+Daily paid job|Kerja harian|日结工作|Trabajo diario|日払い|일당제|Подработка|Diária
+Gatherings left today|Sisa tebangan|今日剩余采集|Talas restantes|今日の伐採残り|남은 벌목|Осталось рубок|Cortes restantes
+Catches left today|Sisa memancing|今日剩余垂钓|Capturas restantes|今日の釣り残り|남은 낚시|Осталось уловов|Pescarias restantes
+Care needed now|Perlu dirawat sekarang|需要立即照顾|Necesita cuidados|今すぐお世話が必要|지금 돌봐 주세요|Срочно нужен уход|Precisa de cuidados
+#h care left|Sisa perawatan {0} jam|照护还剩{0}小时|Quedan {0} h de cuidados|お世話はあと{0}時間|돌봄 {0}시간 남음|Уход ещё на {0} ч|Restam {0} h de cuidados
+Prepare her next day of care before leaving home.|Siapkan perawatan Ibu untuk sehari sebelum pergi.|出门前为妈妈备好一天的饭和药。|Prepara los cuidados de mamá para un día antes de salir.|外出前にお母さんの食事と薬を1日分用意しよう。|외출 전에 엄마의 하루치 식사와 약을 준비하세요.|Перед выходом приготовьте маме еду и лекарства на день.|Antes de sair, prepare a comida e os remédios da mamãe para o dia.
+Not enough energy. Sleep in your bed at home.|Tenaga kurang. Tidurlah di rumah.|体力不足，回家睡一觉吧。|Sin energía. Duerme en tu cama.|体力不足。家のベッドで寝よう。|기력이 부족해요. 집 침대에서 자세요.|Мало сил. Поспите дома в кровати.|Sem energia. Durma na sua cama.
+Not enough energy. Rest on the garden bench for free.|Tenaga kurang. Istirahat gratis di bangku taman.|体力不足，在花园长椅免费休息吧。|Sin energía. Descansa gratis en el banco del jardín.|体力不足。庭のベンチで無料で休もう。|기력이 부족해요. 정원 벤치에서 무료로 쉬세요.|Мало сил. Отдохните бесплатно на скамейке в саду.|Sem energia. Descanse de graça no banco do jardim.
+You can't keep sleeping on the bench! Get some sleep in bed first.|Jangan terus tidur di bangku! Tidur di ranjang dulu.|不能一直睡长椅！先回床上睡一觉。|¡No puedes seguir durmiendo en el banco! Duerme en tu cama primero.|ベンチで寝てばかりはダメ！先にベッドで寝よう。|벤치에서 계속 잘 수 없어요! 먼저 침대에서 자세요.|Нельзя всё время спать на скамейке! Сначала поспите в кровати.|Não dá para dormir sempre no banco! Durma na cama primeiro.
+Sleep in bed to rest here again|Tidur di ranjang dulu|先上床睡觉才能再次休息|Duerme en casa para volver a descansar aquí|先にベッドで寝よう|침대에서 잔 후 다시 쉬세요|Сначала поспите в кровати|Durma na cama antes de voltar
+Mom needs one cooked meal.|Ibu perlu satu makanan matang.|妈妈需要一份熟食。|Mamá necesita una comida preparada.|お母さんに料理を1食用意しよう。|엄마에게 요리 한 끼가 필요해요.|Маме нужна порция готовой еды.|Mamãe precisa de uma refeição pronta.
+Get medicine at the town clinic.|Beli obat di klinik kota.|去镇上诊所买药。|Compra medicina en la clínica.|町の診療所で薬を買おう。|마을 진료소에서 약을 사세요.|Купите лекарство в клинике.|Compre remédio na clínica.
+You need a meal. Cook fish and wood, or buy one in town.|Perlu makanan. Masak ikan dengan kayu atau beli di kota.|需要食物。用木柴煮鱼或去镇上买。|Necesitas comida. Cocina pescado con leña o compra en el pueblo.|料理が必要。薪で魚を焼くか町で買おう。|음식이 필요해요. 장작으로 생선을 굽거나 마을에서 사세요.|Нужна еда. Приготовьте рыбу на дровах или купите в городе.|Você precisa de comida. Cozinhe peixe com lenha ou compre na vila.
+Mom is healthy and takes care of her own meals.|Ibu sudah sehat dan bisa makan sendiri.|妈妈康复了，能自己吃饭了。|Mamá está sana y ya prepara su comida.|お母さんは元気で自分で食事ができる。|엄마는 건강해서 혼자 식사할 수 있어요.|Мама здорова и готовит сама.|Mamãe já se alimenta sozinha.
+Mom is cured and no longer needs medicine.|Ibu sembuh dan tak perlu obat lagi.|妈妈已康复，不再需要药了。|Mamá se curó y ya no necesita medicina.|お母さんは治ったのでもう薬はいらない。|엄마는 다 나아서 약이 필요 없어요.|Мама выздоровела. Лекарства больше не нужны.|Mamãe está curada e não precisa mais de remédios.
+Woodcutting banned|Dilarang menebang|禁止砍树|Tala prohibida|伐採禁止|벌목 금지|Рубка запрещена|Corte proibido
+Woodcutting is banned until you sleep again.|Dilarang menebang sampai kamu tidur lagi.|下次睡醒前禁止砍树。|No puedes talar hasta que vuelvas a dormir.|次に寝るまで伐採は禁止。|다시 잘 때까지 벌목 금지예요.|Рубить нельзя до следующего сна.|Não pode cortar árvores até dormir de novo.
+Withdrawals are frozen until you sleep again.|Tak bisa menarik dana sampai tidur lagi.|下次睡醒前暂停取款。|No puedes retirar dinero hasta que duermas.|次に寝るまで出金はできない。|다시 잘 때까지 출금할 수 없어요.|Снятие запрещено до следующего сна.|Saques suspensos até você dormir de novo.
+# wood left at triple price|Sisa {0} kayu harga tiga kali lipat|还可按三倍价卖{0}份木材|Quedan {0} maderas al triple|3倍で売れる木材はあと{0}個|세 배 가격 목재 {0}개 남음|По тройной цене ещё {0} ед.|Mais {0} madeiras pelo triplo
+# bonus chops left|Sisa {0} tebangan bonus|还剩{0}次额外收获|Quedan {0} talas extra|残り{0}回の伐採ボーナス|보너스 벌목 {0}회 남음|Ещё {0} рубок с бонусом|Mais {0} cortes com bônus
+Used|Terpakai|已使用|Usado|使用済み|사용함|Использовано|Usado
+Opens at|Buka pukul|开门时间|Abre a las|開店|개점|Открытие в|Abre às
+The market is closed|Pasar tutup|集市已打烊|El mercado está cerrado|市場は休み|시장이 닫혔어요|Рынок закрыт|O mercado está fechado
+The bank is closed|Bank tutup|银行已打烊|El banco está cerrado|銀行は休み|은행이 닫혔어요|Банк закрыт|O banco está fechado
+The clinic is closed|Klinik tutup|诊所已打烊|La clínica está cerrada|診療所は休み|진료소가 닫혔어요|Клиника закрыта|A clínica está fechada
+The workshop is closed|Bengkel tutup|工坊已打烊|El taller está cerrado|工房は休み|공방이 닫혔어요|Мастерская закрыта|A oficina está fechada
+The workshop is closed until you sleep again|Bengkel tutup sampai tidur lagi|睡醒前工坊休息|El taller cierra hasta que duermas|次に寝るまで工房は休み|다시 잘 때까지 공방은 쉬어요|Мастерская закрыта до следующего сна|A oficina fecha até você dormir
+The market is closed until you sleep again|Pasar tutup sampai tidur lagi|睡醒前集市休息|El mercado cierra hasta que duermas|次に寝るまで市場は休み|다시 잘 때까지 시장은 쉬어요|Рынок закрыт до следующего сна|O mercado fecha até você dormir
+The bank is closed until you sleep again|Bank tutup sampai tidur lagi|睡醒前银行休息|El banco cierra hasta que duermas|次に寝るまで銀行は休み|다시 잘 때까지 은행은 쉬어요|Банк закрыт до следующего сна|O banco fecha até você dormir

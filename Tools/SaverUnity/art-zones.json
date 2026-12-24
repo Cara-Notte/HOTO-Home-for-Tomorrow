@@ -1,0 +1,28 @@
+{
+  "about": "Assigns each original picture to one download. First match wins. x is the world range in which outdoor scenery is visible.",
+  "tiles": {"keys": ["Coastal/ground", "Coastal/world_landscape"], "width": 256, "origin": -33, "pixelsPerUnit": 48, "mirror": 62},
+  "packs": [
+    {"name": "hud", "match": "^Clock|/(icon_(?!bank_)|portrait_|momhead$|popup_frame|story_|sky_|body_|head_|arm_|leg$|skirt$|paper$|inkpanel$)"},
+    {"name": "base", "match": "/(house\\d|landscape_sky_clear|landscape_clouds|tree\\d|fern$|wild_daisies|coastal_heather|pot$|oak_owl_perch|gull_)"},
+    {"name": "home", "match": "/(garden_fence_|bench$)", "x": [-7.8, 9.4]},
+    {"name": "shark", "match": "/npc_loan_shark_", "x": [-8.3, -6.2]},
+    {"name": "room", "match": "/(room|home_night|home_mat|headboard|bed|blanket|stove|sleepbed|chest|board)$|/(mom_bed_|home_fire$)", "place": "Interior"},
+    {"name": "room1", "match": "/(room|home_night|home_mat|headboard|bed|blanket|stove|sleepbed|chest|board)1$", "place": "Interior", "level": 1},
+    {"name": "room2", "match": "/((room|home_night|home_mat|headboard|bed|blanket|stove|sleepbed|chest|board)2|home_table)$", "place": "Interior", "level": 2},
+    {"name": "mom", "match": "/mom-idle$", "cured": true},
+    {"name": "book", "match": "/(diary_|menu_pause$)"},
+    {"name": "menu", "match": "/(title_diary|diary_|menu_)"},
+    {"name": "forest", "match": "/forest_", "x": [-21.6, -6.4]},
+    {"name": "beach", "match": "/(beach_sand|shore_|dolphin_|pier|rowboat|fishbasket|crate|barrel|wave_)", "x": [-40, -20.1]},
+    {"name": "market", "match": "/(npc_merchant|town_market_|market_hours)", "x": [9.3, 16.1]},
+    {"name": "cobbles", "match": "/village_cobbles", "x": [8.7, 38.5]},
+    {"name": "clinic", "match": "/(npc_healer|town_clinic_|clinic_|bunting)", "x": [13.8, 24.3]},
+    {"name": "workshop", "match": "/(npc_carpenter|town_workshop_|workshop_hours)", "x": [23.3, 30.2]},
+    {"name": "bank", "match": "/(town_bank|bank_hours)", "x": [30.5, 38.5]},
+    {"name": "lobby", "match": "/(bank_(room|counter|exit|lobby)|npc_banker|bank_card_|icon_bank_)", "place": "BankInterior"},
+    {"name": "events", "match": "/event_"},
+    {"name": "story", "match": "/Opening/", "onDemand": true},
+    {"name": "endings", "match": "/Ending/", "onDemand": true},
+    {"name": "extra", "match": ""}
+  ]
+}

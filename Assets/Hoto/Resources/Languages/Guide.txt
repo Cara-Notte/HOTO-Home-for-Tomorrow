@@ -1,0 +1,32 @@
+How to win|Cara menang|如何获胜|Cómo ganar|クリア条件|승리 조건|Как победить|Como vencer
+Getting around|Kendali|操作指南|Controles|操作方法|조작법|Управление|Controles
+Keep both of you alive|Jaga kalian berdua|照顾好你和妈妈|Cuida de ambos|二人で生き抜く|둘 다 건강하게|Береги себя и маму|Cuide de vocês dois
+Bring Mom meals and medicine. Save for her cure at the clinic.|Beri Ibu makan dan obat. Tabung untuk pengobatan di klinik.|给妈妈送饭喂药，攒够诊所的治疗费。|Dale comida y medicina a mamá. Ahorra para curarla en la clínica.|食事と薬を届け、診療所の治療費を貯めよう。|엄마의 식사와 약을 챙기며 치료비를 모아요.|Корми маму и давай ей лекарства. Копи на лечение.|Leve comida e remédios à mamãe. Poupe para a clínica.
+Make a living|Cari nafkah|谋生|Gánate la vida|生活費を稼ぐ|생활비 벌기|Зарабатывай|Ganhe a vida
+Sell fish and wood or work a shift. Rest on the bench once between sleeps.|Jual ikan dan kayu atau bekerja. Istirahat di bangku sekali tiap bangun.|卖鱼、卖木材或打工。每次睡醒后可坐长椅休息一次。|Vende pescado y madera o trabaja. Usa el banco una vez entre sueños.|魚や木材を売るか働こう。眠るまでに一度ベンチで休める。|생선과 목재를 팔거나 일해요. 잠들기 전 벤치에서 한 번 쉴 수 있어요.|Продавай рыбу и дрова или работай. До сна раз отдохни на скамье.|Venda peixe e madeira ou trabalhe. Descanse no banco uma vez entre sonos.
+Finish both repairs|Dua kali perbaikan|完成两次修缮|Haz las dos reparaciones|家を２回修理|두 번 수리하기|Дважды почини дом|Faça os dois reparos
+Use the board inside the cottage. Pay the mortgage there if you have one.|Gunakan papan di rumah. Bayar juga KPR di sana.|用屋里的图板修房子。房贷也在那里还。|Usa el tablero de casa. Paga allí la hipoteca si la tienes.|家の設計図で修理し、住宅ローンも返そう。|집 안 설계도로 수리하고 주택 대출도 갚아요.|Используй план в доме. Там же выплачивается ипотека.|Use a planta da casa. Pague a hipoteca ali, se houver.
+Clear every debt|Lunasi semua utang|还清所有债务|Salda las deudas|借金を完済|모든 빚 갚기|Верни все долги|Quite as dívidas
+Clear any bank loans. On Hard, pay the loan shark by the fence too.|Lunasi pinjaman bank. Di level Sulit, bayar rentenir di pagar juga.|还清银行贷款。困难模式下还要去篱笆边还高利贷。|Paga al banco. En Difícil, paga también al usurero junto a la cerca.|銀行に返済。むずかしいモードでは柵の高利貸しにも返そう。|은행 대출을 갚아요. 어려움에서는 울타리 옆 사채업자에게도 갚아요.|Верни кредиты банку. На сложном уровне заплати и ростовщику у забора.|Pague o banco. No Difícil, pague também o agiota junto à cerca.
+Walk|Berjalan|行走|Caminar|歩く|걷기|Ходьба|Andar
+Use WASD or the arrow keys, or click or tap the ground.|Gunakan WASD, tombol arah atau ketuk tanah.|使用 WASD、方向键或点击地面。|Usa WASD, las flechas o toca el suelo.|WASD、矢印キー、または地面をタップ。|WASD, 방향키를 쓰거나 땅을 누르세요.|Используй WASD, стрелки или нажимай на землю.|Use WASD, as setas ou toque no chão.
+Interact|Interaksi|互动|Interactuar|調べる|상호작용|Действия|Interagir
+Move close and press E or tap the prompt. Check time and energy first.|Dekati lalu tekan E atau ketuk perintah. Cek waktu dan tenaga.|靠近后按 E 或点击提示。先确认时间和体力。|Acércate y pulsa E o toca el aviso. Revisa la hora y la energía.|近づいて E か表示をタップ。時間と体力を確認しよう。|다가가 E나 안내를 눌러요. 시간과 기력도 확인해요.|Подойди и нажми E или подсказку. Следи за временем и силами.|Chegue perto e aperte E ou toque no aviso. Confira a hora e a energia.
+Open your bag|Buka tas|打开背包|Abre la bolsa|バッグを開く|가방 열기|Открой сумку|Abra a bolsa
+Press I or Tab to see your supplies and eat a meal.|Tekan I atau Tab untuk melihat bekal dan makan.|按 I 或 Tab 查看物资、吃饭。|Pulsa I o Tab para ver tus recursos y comer.|I か Tab で持ち物を確認して食事ができるよ。|I나 Tab으로 물품을 확인하고 식사해요.|Нажми I или Tab, чтобы проверить запасы и поесть.|Aperte I ou Tab para ver itens e comer.
+Pause or go back|Jeda atau kembali|暂停或返回|Pausa o vuelve|一時停止と戻る|일시 정지 및 뒤로|Пауза или назад|Pausa ou voltar
+Press Esc to pause or close a page.|Tekan Esc untuk jeda atau menutup halaman.|按 Esc 暂停或关闭页面。|Pulsa Esc para pausar o cerrar una página.|Esc で一時停止、またはページを閉じる。|Esc로 멈추거나 페이지를 닫아요.|Esc ставит на паузу или закрывает страницу.|Aperte Esc para pausar ou fechar uma página.
+Difficulty guide|Panduan kesulitan|难度指南|Guía de dificultad|難易度ガイド|난이도 안내|Уровни сложности|Guia de dificuldade
+Starting costs|Biaya awal|初始费用|Costes iniciales|必要な費用|초기 비용|Расходы|Custos iniciais
+Daily life|Keseharian|日常生活|Día a día|日常生活|일상|Повседневность|Dia a dia
+Cure|Pengobatan|治疗|Cura|治療|치료|Лечение|Cura
+Both repairs|Perbaikan|两次修缮|Reparaciones|修理２回|수리 2회|Два ремонта|Reparos
+Owned|Milik sendiri|自有|Propia|持ち家|소유|Своя|Própria
+Total coins|Total koin|金币总计|Total|合計|총 동전|Всего|Total
+On Hard|Mode Sulit|困难模式|En Difícil|むずかしい場合|어려움 모드|Сложный уровень|No Difícil
+The loan shark adds #% to what you still owe every midnight.|Tiap tengah malam, bunga rentenir {0}% ditambahkan ke sisa utang.|每晚零点，高利贷按剩余欠款加收 {0}% 利息。|El usurero suma un {0}% a la deuda cada medianoche.|毎晩０時に高利貸しの残高に{0}%の利子がつく。|자정마다 남은 사채에 {0}% 이자가 붙어요.|Ростовщик добавляет {0}% к остатку каждую полночь.|O agiota soma {0}% à dívida a cada meia-noite.
+Shift energy|Tenaga kerja|工作体力|Energía|仕事の体力|근무 기력|Силы|Energia
+Shift pay|Upah|工资|Salario|賃金|급여|Оплата|Salário
+Hunger / hr|Lapar / jam|每小时饱腹|Hambre/h|空腹/時|시간당 허기|Голод/ч|Fome/h
+Meal restores|Kenyang|餐食恢复|Alimento|食事回復|식사 회복|От еды|Refeição
+Sleep energy|Tidur|睡眠恢复|Descanso|睡眠回復|수면 회복|От сна|Sono

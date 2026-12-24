@@ -1,0 +1,28 @@
+Done|Selesai|已完成|Hecho|完了|완료|Готово|Feito
+Use 1 meal|Pakai 1 makanan|消耗1份食物|Usar 1 comida|料理を1食使う|음식 1개 사용|Потратить 1 порцию|Usar 1 refeição
+Use 1 medicine|Pakai 1 obat|消耗1份药|Usar 1 medicina|薬を1個使う|약 1개 사용|Потратить 1 лекарство|Usar 1 remédio
+Restore # hunger|Pulihkan {0} kenyang|恢复{0}点饱腹|Recupera {0} de saciedad|満腹度を{0}回復|포만감 {0} 회복|Сытость +{0}|Recupera {0} de saciedade
+No time cost|Tanpa waktu|不耗时|Sin gastar tiempo|時間消費なし|시간 소모 없음|Без затрат времени|Sem gastar tempo
+Prepare # hours of care|Siapkan perawatan {0} jam|准备{0}小时的照护|Prepara cuidados para {0} h|{0}時間分を準備|{0}시간 돌봄 준비|Уход на {0} ч|Cuidados por {0} h
+replaces remaining coverage|mengganti sisa waktu|替换剩余时间|sustituye el tiempo restante|残り時間を上書き|남은 시간 대체|заменит остаток|substitui o tempo restante
+# hours pass|Berlalu {0} jam|经过{0}小时|Pasan {0} h|{0}時間経過|{0}시간 경과|Пройдёт {0} ч|Passam-se {0} h
+Free rest|Istirahat gratis|免费休息|Descanso gratis|無料で休む|무료 휴식|Бесплатный отдых|Descanso grátis
+Balance after|Saldo akhir|剩余金额|Saldo final|残金|남은 돈|Остаток|Saldo final
+Due Day|Jatuh tempo hari|到期日|Vence el día|返済日|상환일|Срок, день|Vence no dia
+# coins due|Tagihan {0} koin|应付{0}枚|Debes {0} monedas|返済額{0}枚|상환액 {0}코인|К оплате {0} мон.|Deve {0} moedas
+# coins overdue|Tunggakan {0} koin|已逾期{0}枚|Vencido por {0} monedas|延滞{0}枚|연체 {0}코인|Просрочено {0} мон.|Em atraso {0} moedas
+h|j|小时|h|時間|시간|ч|h
+Meal due|Waktunya makan|需要喂饭|Falta comida|食事が必要|식사 필요|Нужна еда|Falta comida
+Medicine due|Waktunya obat|需要喂药|Falta medicina|薬が必要|약 필요|Нужно лекарство|Falta remédio
+Stove upgraded.|Kompor ditingkatkan.|炉灶已升级。|Cocina mejorada.|コンロを強化した。|화로를 강화했어요.|Печь улучшена.|Fogão melhorado.
+Fishing Rod upgraded.|Pancing ditingkatkan.|鱼竿已升级。|Caña mejorada.|釣り竿を強化した。|낚싯대를 강화했어요.|Удочка улучшена.|Vara melhorada.
+Axe upgraded.|Kapak ditingkatkan.|斧头已升级。|Hacha mejorada.|斧を強化した。|도끼를 강화했어요.|Топор улучшен.|Machado melhorado.
++# coins. Thank you for the help.|+{0} koin. Terima kasih atas bantuannya.|+{0}枚金币。谢谢帮忙！|+{0} monedas. Gracias por tu ayuda.|+{0}枚。助かったよ！|+{0}코인. 도와줘서 고마워요.|+{0} мон. Спасибо за помощь!|+{0} moedas. Obrigado pela ajuda!
+Choose a quantity from 1 to 999.|Pilih jumlah 1 sampai 999.|请选择1到999之间的数量。|Elige entre 1 y 999.|1～999の数量を選んでください。|1~999 사이로 선택하세요.|Выберите количество от 1 до 999.|Escolha de 1 a 999.
+Choose one upgrade at a time.|Pilih satu peningkatan saja.|每次只能升级一次。|Elige una mejora cada vez.|強化は一つずつ選んでください。|한 번에 하나씩 강화하세요.|Улучшайте по одному.|Escolha uma melhoria por vez.
+Your wallet is full.|Dompet penuh.|钱包已满。|Tu bolsa está llena.|財布がいっぱい。|지갑이 가득 찼어요.|Кошелёк полон.|Sua carteira está cheia.
+Your savings are full.|Tabungan penuh.|存款已满。|Tus ahorros están al máximo.|貯金が上限に達した。|예금이 가득 찼어요.|Счёт заполнен.|Poupança cheia.
+No living campaign could be loaded. Start a new game.|Tidak ada simpanan aktif. Mulai permainan baru.|无法读取进度，请开始新游戏。|No hay partida activa. Inicia una nueva.|再開できるデータがありません。新しく始めよう。|이어 할 게임이 없어요. 새 게임을 시작하세요.|Нет активного сохранения. Начните новую игру.|Sem partida ativa. Inicie um novo jogo.
+This campaign has ended.|Permainan selesai.|本局游戏已结束。|La partida ha terminado.|ゲームは終了した。|게임이 끝났어요.|Игра завершена.|A partida terminou.
+The child died from hunger. This campaign has ended.|Anak itu meninggal karena kelaparan. Permainan berakhir.|孩子因饥饿离世。游戏结束。|El hambre acabó con tu vida. Fin de la partida.|子どもは飢えで亡くなった。ゲーム終了。|아이가 굶주림으로 숨졌어요. 게임이 끝났어요.|Ребёнок погиб от голода. Игра окончена.|A criança morreu de fome. Fim de jogo.
+Mom died without sufficient care. This campaign has ended.|Ibu meninggal karena kurang perawatan. Permainan berakhir.|妈妈因缺乏照顾而离世。游戏结束。|Mamá murió por falta de cuidados. Fin de la partida.|お母さんは看病が足りず亡くなった。ゲーム終了。|돌봄이 부족해 엄마가 돌아가셨어요. 게임이 끝났어요.|Мама умерла без должного ухода. Игра окончена.|Mamãe morreu por falta de cuidados. Fim de jogo.

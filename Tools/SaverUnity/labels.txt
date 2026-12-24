@@ -1,0 +1,5 @@
+title|HOTO|HOTO
+name|Home for Tomorrow|Home for Tomorrow
+loading|Loading the village · {percent}%|Memuat desa · {percent}%
+failure|The village couldn’t load. Check the connection and try again.|Desa belum bisa dimuat. Periksa koneksi dan coba lagi.
+retry|Try again|Coba lagi

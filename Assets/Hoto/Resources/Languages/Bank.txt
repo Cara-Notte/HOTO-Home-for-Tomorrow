@@ -1,0 +1,60 @@
+Bank guide|Panduan bank|银行指南|Guía del banco|銀行ガイド|은행 안내|О банке|Guia do banco
+Your savings|Tabunganmu|你的存款|Tus ahorros|あなたの貯金|내 예금|Твои сбережения|Sua poupança
+Your loan|Pinjamanmu|你的贷款|Tu préstamo|借入金|내 대출|Твой кредит|Seu empréstimo
+Open an account|Buka rekening|开户|Abrir cuenta|口座開設|계좌 개설|Открыть счёт|Abrir conta
+Open savings once for free to unlock deposits and withdrawals.|Buka rekening gratis untuk setor dan tarik.|免费开户后即可存取款。|Abre una cuenta gratis para ingresar y retirar dinero.|無料で口座を開くと入出金ができる。|무료 계좌를 개설하면 입출금할 수 있어요.|Открой бесплатный счёт для пополнения и снятия.|Abra uma conta grátis para depositar e sacar.
+Move coins from your wallet into savings to earn interest.|Setor koin ke tabungan agar berbunga.|把金币存入银行可获得利息。|Ingresa monedas para ganar intereses.|預金すると利息がつく。|동전을 예금하면 이자가 붙어요.|Положи монеты на счёт под проценты.|Deposite moedas para ganhar juros.
+Move coins back into your wallet to spend them in town.|Tarik koin ke dompet untuk belanja.|取回金币后就能去镇上消费。|Retira monedas para gastar en el pueblo.|コインを引き出して町で使おう。|동전을 출금해 마을에서 써요.|Сними деньги для покупок в городе.|Saque moedas para gastar na vila.
+Savings interest|Bunga tabungan|存款利息|Intereses|預金利息|예금 이자|Процент по вкладу|Juros da poupança
+Pay from your wallet. Interest comes first, then the amount borrowed.|Bayar dari dompet. Bunga dulu, lalu pokok.|用钱包还款。先还利息，再还本金。|Paga con la cartera. Primero el interés y luego el capital.|財布から返済。利息を先に、元金は後で払う。|지갑에서 이자부터 갚고 원금을 갚아요.|Плати из кошелька. Сначала проценты, потом долг.|Pague da carteira. Primeiro os juros, depois a dívida.
+Credit limit after payoff|Limit setelah lunas|还清后的额度|Límite al liquidar|完済後の限度額|상환 후 한도|Лимит после выплаты|Limite após quitar
+Credit card application|Pengajuan kartu kredit|申请信用卡|Solicitud de tarjeta|カードの申請|신용카드 신청|Заявка на карту|Solicitar cartão
+Are you 18 years old or older?|Usiamu 18 tahun atau lebih?|你已年满18岁吗？|¿Tienes 18 años o más?|18歳以上ですか？|만 18세 이상인가요?|Тебе уже есть 18 лет?|Você tem 18 anos ou mais?
+Village bank|Bank desa|村庄银行|Banco local|村の銀行|마을 은행|Сельский банк|Banco da vila
+Choose a card|Pilih kartu|选择卡片|Elige tarjeta|カードを選ぶ|카드 선택|Выбор карты|Escolha um cartão
+Compare cards|Bandingkan kartu|对比卡片|Comparar tarjetas|カードの比較|카드 비교|Сравнение карт|Comparar cartões
+Blue card|Kartu biru|蓝卡|Tarjeta azul|ブルーカード|블루 카드|Синяя карта|Cartão azul
+Gold card|Kartu emas|金卡|Tarjeta dorada|ゴールドカード|골드 카드|Золотая карта|Cartão ouro
+Black card|Kartu hitam|黑卡|Tarjeta negra|ブラックカード|블랙 카드|Чёрная карта|Cartão preto
+Blue|Biru|蓝卡|Azul|ブルー|블루|Синяя|Azul
+Gold|Emas|金卡|Oro|ゴールド|골드|Золото|Ouro
+Black|Hitam|黑卡|Negra|ブラック|블랙|Чёрная|Preto
+home ownership|rumah sendiri|自有房屋|casa propia|持ち家|집 소유|свой дом|casa própria
+Starting limit|Limit awal|初始额度|Límite inicial|初期限度額|초기 한도|Первый лимит|Limite inicial
+Draw interest|Bunga pinjaman|借款利率|Interés|借入利息|대출 이자|Ставка|Juros
+Due in|Jatuh tempo|还款期限|Plazo|返済期間|상환 기간|Срок|Prazo
+days|hari|天|días|日|일|дн.|dias
+Overdue / night|Denda / malam|每晚罚息|Mora por día|延滞利息/日|연체 이자/일|Пеня в сутки|Mora por dia
+Limit if on time|Tepat waktu|按时还款|A tiempo|期限内|기한 준수|В срок|Em dia
+Limit if late|Terlambat|逾期还款|Con retraso|延滞時|연체 시|Просрочка|Em atraso
+Your limit changes when you pay in full.|Limit berubah setelah lunas.|还清后将调整额度。|Tu límite cambia al liquidar la deuda.|完済で限度額が変わる。|완납 시 한도가 바뀌어요.|При погашении лимит изменится.|Seu limite muda ao quitar a dívida.
+Active|Aktif|使用中|Activa|使用中|사용 중|Активна|Ativo
+Select|Pilih|选择|Elegir|選択|선택|Выбрать|Escolher
+Lower tier|Lebih rendah|低等级|Inferior|下位|낮은 등급|Ниже|Inferior
+Locked|Terkunci|未解锁|Bloqueada|未解放|잠김|Закрыта|Bloqueado
+On hand|Tunai|现金|Efectivo|所持金|보유액|На руках|Em mãos
+No signup fee|Gratis|免费申请|Sin comisión|入会無料|가입비 없음|Без комиссии|Sem taxa
+Pay off your mortgage to qualify for Black.|Lunasi KPR untuk kartu hitam.|还清房贷才能申请黑卡。|Paga la hipoteca para obtener la negra.|住宅ローン完済でブラックが解放。|주택 대출을 갚아야 블랙 카드를 받을 수 있어요.|Для чёрной карты погаси ипотеку.|Quite a hipoteca para obter o cartão preto.
+Select a card to sign up.|Pilih kartu untuk mendaftar.|选择卡片进行申请。|Elige una tarjeta para solicitarla.|申請するカードを選ぼう。|신청할 카드를 고르세요.|Выбери карту для заявки.|Escolha um cartão para solicitar.
+Upgrades keep any higher limit you earned.|Limit yang lebih tinggi tetap berlaku.|升级时保留原有较高额度。|Al mejorar conservas el límite superior.|上位カードでも高い限度額を維持。|승급해도 기존의 높은 한도는 유지돼요.|При улучшении высокий лимит сохранится.|Ao melhorar, mantém o limite maior.
+each midnight|tiap tengah malam|每晚零点|cada medianoche|毎晩０時|매일 자정|в полночь|à meia-noite
+Fractions carry over.|Pecahan diakumulasi.|小数部分会累积。|Las fracciones se acumulan.|端数は繰り越す。|소수점은 이월돼요.|Остаток переносится.|Frações se acumulam.
+Credit limit|Limit kredit|信用额度|Límite|限度額|한도|Лимит|Limite
+Credit cards are available from age 18.|Kartu kredit untuk usia 18 tahun ke atas.|年满18岁才能申请信用卡。|Tarjetas a partir de los 18 años.|カードは18歳以上。|만 18세부터 신청할 수 있어요.|Карты доступны с 18 лет.|Cartões a partir de 18 anos.
+Each draw adds #%. All draws are due # days after the first.|Bunga {0}% tiap pinjam. Lunasi {1} hari sejak pinjaman pertama.|每笔加收 {0}%，首笔借款后 {1} 天内全部还清。|Cada préstamo suma {0} %. Vencen a los {1} días del primero.|毎回{0}%加算。初回から{1}日後に全額返済。|매번 {0}% 추가. 첫 대출 후 {1}일 안에 모두 갚아요.|Каждый заём +{0}%. Срок — {1} дн. с первого займа.|Cada saque soma {0}%. Vence {1} dias após o primeiro.
+Your card sets the rate and limit. All draws share the first deadline.|Bunga dan limit sesuai kartu. Tenggat ikut pinjaman pertama.|利率和额度由卡片决定。所有借款共用首次还款期限。|La tarjeta fija interés y límite. Todos vencen con el primero.|利率と限度額はカード次第。期限は初回と同じ。|카드별 이율과 한도 적용. 만기는 첫 대출과 같아요.|Ставка и лимит по карте. Срок общий с первого займа.|O cartão define taxa e limite. O primeiro prazo vale para todos.
+Borrowing stops. Each midnight adds #% to the balance.|Pinjaman diblokir. Bunga {0}% tiap tengah malam.|停止放贷，每晚零点加收 {0}%。|Sin préstamos. Se suma {0} % cada medianoche.|借入停止。毎晩０時に{0}%加算。|대출 중단. 자정마다 {0}% 추가돼요.|Займы закрыты. В полночь +{0}% к долгу.|Crédito suspenso. Mais {0}% à meia-noite.
+Borrowing stops. Interest grows each midnight until you pay in full.|Pinjaman diblokir. Bunga naik tiap malam sampai lunas.|停止放贷。还清前每晚零点加收利息。|Sin préstamos. El interés sube cada noche hasta liquidar.|借入停止。完済まで毎晩利息が増える。|대출 중단. 완납까지 매일 밤 이자가 늘어요.|Новых займов нет. Каждую ночь долг растёт до выплаты.|Crédito suspenso. Juros diários até quitar.
+Pay on time to raise it. Late payoff lowers it.|Tepat waktu naik, terlambat turun.|按时还款可提额，逾期会降额。|Paga a tiempo para subirlo. El retraso lo baja.|期限内なら上がり、延滞で下がる。|제때 갚으면 오르고 늦으면 내려가요.|В срок — вырастет, позже — снизится.|Pague em dia para aumentar. Atrasos reduzem.
+On time|Tepat waktu|按时|A tiempo|期限内|정시|В срок|Em dia
+Late|Terlambat|逾期|Tarde|延滞|연체|Поздно|Atraso
+Good morning! How can I help you?|Selamat pagi! Ada yang bisa dibantu?|早上好！需要什么帮助？|¡Buenos días! ¿En qué te ayudo?|おはようございます。ご用件は？|좋은 아침이에요! 무엇을 도와드릴까요?|Доброе утро! Чем помочь?|Bom dia! Como posso ajudar?
+Good afternoon! How can I help you?|Selamat siang! Ada yang bisa dibantu?|下午好！需要什么帮助？|¡Buenas tardes! ¿En qué te ayudo?|こんにちは。ご用件は？|안녕하세요! 무엇을 도와드릴까요?|Добрый день! Чем помочь?|Boa tarde! Como posso ajudar?
+Amount in coins|Jumlah koin|金币数|Monedas|コイン数|동전 수|Монет|Moedas
+Available credit|Sisa limit|可用额度|Crédito disponible|利用可能額|남은 한도|Доступно|Crédito disponível
+Total due|Total utang|应还合计|Total a pagar|返済総額|상환 총액|Итого к оплате|Total devido
+Withdrawals frozen|Tarik diblokir|暂停取款|Retiros bloqueados|引き出し停止|출금 정지|Снятие закрыто|Saques suspensos
+Savings account open|Rekening aktif|账户已开立|Cuenta abierta|口座開設済み|계좌 개설 완료|Счёт открыт|Conta aberta
+Black card active|Kartu hitam aktif|黑卡已启用|Tarjeta negra activa|ブラック利用中|블랙 카드 사용 중|Чёрная карта активна|Cartão preto ativo
+Upgrade Blue card|Tingkatkan kartu biru|升级蓝卡|Mejorar tarjeta azul|ブルーを更新|블루 카드 승급|Улучшить синюю карту|Melhorar cartão azul
+Upgrade Gold card|Tingkatkan kartu emas|升级金卡|Mejorar tarjeta dorada|ゴールドを更新|골드 카드 승급|Улучшить золотую карту|Melhorar cartão ouro

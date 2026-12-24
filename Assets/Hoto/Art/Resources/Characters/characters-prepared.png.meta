@@ -1,0 +1,1418 @@
+fileFormatVersion: 2
+guid: 2f5149bd8fb0960448613113c83d33a6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 80
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boy_idle_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1584
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c12e01ecbfd7d74baa6e39f655739cf
+      internalID: 859647218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_idle_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1584
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 683e96398b008c34ca2c332904d41a8c
+      internalID: -1467838358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_idle_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1584
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cec678c95c2ead34d85531efeb8ecddb
+      internalID: 72554870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_idle_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1584
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f094d6a3e919ff14ca7a4839af097c9c
+      internalID: 1044002923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_walk_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1408
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febcb1c6f6c8efe4cb1504948c98ad40
+      internalID: 1720694440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_walk_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1408
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b0dcdb6ce65dc48a658f12584481f1
+      internalID: -1879290878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_walk_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1408
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c04fa1f93d78d74e9c71b2f185305c9
+      internalID: -51441724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_walk_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1408
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 206b3f50328e9144babc0fa6812276a0
+      internalID: -1085304978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_walk_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1408
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3fcc9f5dcc8d2f47a298e83ace9ee23
+      internalID: 1510879714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_walk_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1408
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d317271044ea7674fa4177d30a5f9140
+      internalID: 547613886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_walk_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1408
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6006fc94625a7647a777798ce80e095
+      internalID: -288012316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_walk_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1408
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72306078882a7c44e98861297f257ffa
+      internalID: -2024011582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_chop_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1232
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b194ed581c7c8f040bca42648cf17418
+      internalID: -1864812170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_chop_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1232
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa5fdc2ae2f850e4583eb98fcdd5aadf
+      internalID: 2040377120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_chop_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1232
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58cecff9c22958245b2feea8cbcd6f0a
+      internalID: -612071888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_chop_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1232
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edd098f4a73f6cf4eae759069077c305
+      internalID: -872450253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_chop_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1232
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c14aa2c8a8414bc42961834b8e6f0bb0
+      internalID: 978495716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_chop_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1232
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd90f6100b9749d4cbfa60750c5ea044
+      internalID: 1803201781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_fish_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479a6402e02d9ea4bb11cae734a000c2
+      internalID: -102573754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_fish_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1056
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c365bcfe1bc8269479d954864db11fcd
+      internalID: -151224606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_fish_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1056
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfecba42509096f4db578373aa6bcd5e
+      internalID: -394026761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_fish_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1056
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 678d6655679f55e4cb5ac605eb947b05
+      internalID: 1419506682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_fish_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1056
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6f8196ed206c6543b3343585fc2b8fa
+      internalID: 1528550222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_fish_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1056
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1945130a97686849afb9b2daaac1e75
+      internalID: -1801954517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_interact_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 190208bea8d18964ca7ccc3030612f76
+      internalID: 1160663064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_interact_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 880
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26feac9c95bee1a448101df407285ba9
+      internalID: -827122281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_interact_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 880
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 781c95acfd7c0414c86fd8ac7448d6c0
+      internalID: 1606931871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boy_interact_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 880
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 765f979acc815014b8f62a8c48d2f3e3
+      internalID: 2050829956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_idle_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56d35aab7b8d99744b8f53867e3bfa72
+      internalID: 711003461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_idle_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 704
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10832b457a6277469ee3df5aa2cec01
+      internalID: 1260010599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_idle_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 308482dafb4d662499a22b1f6259a252
+      internalID: 741290379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_idle_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 704
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cdd765e073980d4e945367e9dd4c062
+      internalID: -498092223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_walk_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfb7cfddc0117f342a0608a8d2630bd6
+      internalID: 1163851479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_walk_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 528
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c13d48f0142324ea886b58343e648b
+      internalID: -1801013211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_walk_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 528
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ef61e76e664fa6499565093e14f1fc9
+      internalID: -625564907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_walk_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 528
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6cfcfb0d69bceb43a0cbc1398cca4bd
+      internalID: -724788756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_walk_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 528
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58b5445533049c4ab35680370f77934
+      internalID: 597335017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_walk_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 528
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 202fb584229d96a4fb662ea7b1756a33
+      internalID: 1748008096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_walk_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 528
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8408ec2a5a8ed5e438189a2c6f0cab94
+      internalID: -1186243244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_walk_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 528
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a603ba69546f77542aba84748c18fd92
+      internalID: 1089390669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_chop_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 258a368961cd44043a4866d879c59c2d
+      internalID: 998079476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_chop_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 352
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feacf810319b6da49bce6f0fcdfa5220
+      internalID: -470716951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_chop_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 352
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a90d6e922c18b54391788a6b671e085
+      internalID: 2093449192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_chop_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 352
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 067ce1313cb548644af82e933008ee72
+      internalID: 700969220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_chop_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 352
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ca1b30f2a135541a34248936d658af
+      internalID: -1712224860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_chop_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 352
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d631331132be9f94abb69fa133d9a78b
+      internalID: -1490077813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_fish_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b94f75ed42a66f448c19d1d995acc89
+      internalID: 427780014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_fish_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 176
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 083fa184548d64b4d9fd066409203a6d
+      internalID: -213666052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_fish_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 176
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 814b306536901fc49838311ddd6cd3ac
+      internalID: 1381439555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_fish_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 176
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd2a0b2e6e03d94c8a0610e1015af5c
+      internalID: 1965637530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_fish_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 176
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dcd380c8d719db47ac9db4692cf8adc
+      internalID: 122296007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_fish_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 176
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a76133e1157589344bb7ebac9eced0b4
+      internalID: -921032194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_interact_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4f622751803ba342b90df8930c08720
+      internalID: 1405903462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_interact_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf7e18db832f0d64c852ac8f64285fd7
+      internalID: 888635821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_interact_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d8aa81062caabf41afb3650d8aa6f44
+      internalID: 633054785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl_interact_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 176
+      alignment: 9
+      pivot: {x: 0.41666666, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7cece9805ee52e469caf39b5a72c368
+      internalID: -623754184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6b18d192d883e684099b36f5fa8a9e04
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boy_chop_00: -1864812170
+      boy_chop_01: 2040377120
+      boy_chop_02: -612071888
+      boy_chop_03: -872450253
+      boy_chop_04: 978495716
+      boy_chop_05: 1803201781
+      boy_fish_00: -102573754
+      boy_fish_01: -151224606
+      boy_fish_02: -394026761
+      boy_fish_03: 1419506682
+      boy_fish_04: 1528550222
+      boy_fish_05: -1801954517
+      boy_idle_00: 859647218
+      boy_idle_01: -1467838358
+      boy_idle_02: 72554870
+      boy_idle_03: 1044002923
+      boy_interact_00: 1160663064
+      boy_interact_01: -827122281
+      boy_interact_02: 1606931871
+      boy_interact_03: 2050829956
+      boy_walk_00: 1720694440
+      boy_walk_01: -1879290878
+      boy_walk_02: -51441724
+      boy_walk_03: -1085304978
+      boy_walk_04: 1510879714
+      boy_walk_05: 547613886
+      boy_walk_06: -288012316
+      boy_walk_07: -2024011582
+      girl_chop_00: 998079476
+      girl_chop_01: -470716951
+      girl_chop_02: 2093449192
+      girl_chop_03: 700969220
+      girl_chop_04: -1712224860
+      girl_chop_05: -1490077813
+      girl_fish_00: 427780014
+      girl_fish_01: -213666052
+      girl_fish_02: 1381439555
+      girl_fish_03: 1965637530
+      girl_fish_04: 122296007
+      girl_fish_05: -921032194
+      girl_idle_00: 711003461
+      girl_idle_01: 1260010599
+      girl_idle_02: 741290379
+      girl_idle_03: -498092223
+      girl_interact_00: 1405903462
+      girl_interact_01: 888635821
+      girl_interact_02: 633054785
+      girl_interact_03: -623754184
+      girl_walk_00: 1163851479
+      girl_walk_01: -1801013211
+      girl_walk_02: -625564907
+      girl_walk_03: -724788756
+      girl_walk_04: 597335017
+      girl_walk_05: 1748008096
+      girl_walk_06: -1186243244
+      girl_walk_07: 1089390669
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

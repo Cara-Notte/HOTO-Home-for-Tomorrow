@@ -1,0 +1,53 @@
+New Game|Permainan baru|新游戏|Nueva partida|はじめから|새 게임|Новая игра|Novo jogo
+Continue|Lanjutkan|继续游戏|Continuar|つづきから|이어하기|Продолжить|Continuar
+How to Play|Cara bermain|玩法说明|Cómo jugar|遊び方|게임 방법|Как играть|Como jogar
+Quit Game|Keluar|退出游戏|Salir|ゲーム終了|게임 종료|Выйти|Sair
+Back|Kembali|返回|Volver|戻る|뒤로|Назад|Voltar
+Close|Tutup|关闭|Cerrar|閉じる|닫기|Закрыть|Fechar
+Main Menu|Menu utama|主菜单|Menú principal|メインメニュー|메인 메뉴|Главное меню|Menu principal
+Resume|Lanjutkan|继续|Reanudar|再開|계속하기|Продолжить|Retomar
+Save and Main Menu|Simpan dan ke menu utama|保存并返回主菜单|Guardar y volver al menú|保存してメニューへ|저장 후 메인 메뉴로|Сохранить и выйти в меню|Salvar e voltar ao menu
+Settings|Pengaturan|设置|Ajustes|設定|설정|Настройки|Configurações
+Music Volume|Volume musik|音乐音量|Volumen de música|音楽の音量|음악 음량|Громкость музыки|Volume da música
+SFX Volume|Volume efek suara|音效音量|Volumen de efectos|効果音の音量|효과음 음량|Громкость эффектов|Volume dos efeitos
+Language|Bahasa|语言|Idioma|言語|언어|Язык|Idioma
+Home for Tomorrow|Rumah untuk esok|明日之家|Un hogar para mañana|明日のわが家|내일의 우리 집|Дом для будущего|Um lar para amanhã
+A new beginning|Awal baru|新的开始|Un nuevo comienzo|新たな始まり|새로운 시작|Новое начало|Um novo começo
+Help Mom recover and save your home.|Bantu Ibu pulih dan selamatkan rumahmu.|帮妈妈康复，守住我们的家。|Ayuda a mamá a sanar y salva tu hogar.|お母さんを元気にして、家を守ろう。|엄마를 돌보고 우리 집을 지켜요.|Помоги маме поправиться и спаси дом.|Ajude a mamãe a melhorar e salve seu lar.
+Chapter I|Bab I|第一章|Capítulo I|第１章|제1장|Глава I|Capítulo I
+Chapter II|Bab II|第二章|Capítulo II|第２章|제2장|Глава II|Capítulo II
+Choose difficulty|Pilih kesulitan|选择难度|Elige la dificultad|難易度を選ぶ|난이도 선택|Выбор сложности|Escolha a dificuldade
+Easy|Mudah|简单|Fácil|かんたん|쉬움|Легко|Fácil
+Medium|Sedang|普通|Normal|ふつう|보통|Средне|Normal
+Hard|Sulit|困难|Difícil|むずかしい|어려움|Сложно|Difícil
+Compare difficulties|Bandingkan kesulitan|对比难度|Comparar dificultades|難易度の比較|난이도 비교|Сравнить уровни|Comparar dificuldades
+Who will you be?|Kamu ingin jadi siapa?|你想扮演谁？|¿Quién serás?|どちらで遊ぶ？|누구로 할까요?|Кем будешь играть?|Quem você vai ser?
+The first morning|Pagi pertama|第一个清晨|La primera mañana|最初の朝|첫 아침|Первое утро|A primeira manhã
+Day one|Hari pertama|第一天|Primer día|初日|첫날|День первый|Primeiro dia
+Play as Boy|Anak laki-laki|选择男孩|Jugar como niño|男の子で遊ぶ|남자아이로 시작|Играть за мальчика|Jogar como menino
+Play as Girl|Anak perempuan|选择女孩|Jugar como niña|女の子で遊ぶ|여자아이로 시작|Играть за девочку|Jogar como menina
+Both children start with the same supplies and abilities.|Keduanya punya bekal dan kemampuan yang sama.|两个孩子的初始物资和能力相同。|Ambos empiezan con los mismos recursos y habilidades.|どちらも持ち物と能力は同じです。|두 아이의 시작 물품과 능력은 같아요.|У обоих одинаковые запасы и навыки.|Os dois começam com os mesmos recursos e habilidades.
+Household journal|Catatan keluarga|家庭日记|Diario familiar|家族の日記|가족 일지|Семейный дневник|Diário da família
+A moment to plan|Saatnya menyusun rencana|休息片刻|Hora de planear|ひと休み|잠시 쉬어 가요|Время передохнуть|Hora de planejar
+Time is still. Take a breath.|Waktu berhenti. Tarik napas.|时间暂停，歇一会儿吧。|El tiempo se detuvo. Respira.|時間が止まったよ。ひと息つこう。|시간이 멈췄어요. 잠시 쉬어요.|Время остановилось. Передохни.|O tempo parou. Respire um pouco.
+House owned|Rumah milik sendiri|房贷已还清|Casa en propiedad|ローン完済|내 집 마련|Дом выкуплен|Casa quitada
+Cured|Sembuh|已康复|Sana|回復済み|완치|Здорова|Curada
+Needs treatment|Perlu pengobatan|需要治疗|Necesita tratamiento|治療が必要|치료 필요|Нужно лечение|Precisa de tratamento
+Recovered|Pulih|已康复|Recuperada|元気になった|회복|Выздоровела|Recuperada
+Care needed|Perlu perawatan|需要照顾|Necesita cuidados|看病が必要|돌봄 필요|Нужен уход|Precisa de cuidados
+Final chapter|Bab terakhir|终章|Capítulo final|最終章|마지막 장|Последняя глава|Capítulo final
+Final stats|Hasil akhir|最终统计|Resultados|最終結果|최종 기록|Итоги|Resultados
+Score|Skor|得分|Puntos|スコア|점수|Счёт|Pontos
+Day reached|Hari terakhir|坚持天数|Último día|到達日|마지막 날|День|Último dia
+Coins|Koin|金币|Monedas|コイン|동전|Монеты|Moedas
+Home|Rumah|家|Hogar|家|집|Дом|Lar
+Mom|Ibu|妈妈|Mamá|お母さん|엄마|Мама|Mamãe
+Coins earned|Pendapatan|赚取金币|Ganancias|収入|번 동전|Заработано|Ganhos
+Coins spent|Pengeluaran|花费金币|Gastos|支出|쓴 동전|Потрачено|Gastos
+Game Over|Permainan berakhir|游戏结束|Fin de la partida|ゲームオーバー|게임 오버|Игра окончена|Fim de jogo
+A home for tomorrow|Rumah untuk esok|明日之家|Un hogar para mañana|明日のわが家|내일의 우리 집|Дом для будущего|Um lar para amanhã
+Congrats, you reached all your goals!|Selamat, semua tujuan tercapai!|恭喜，你完成了所有目标！|¡Cumpliste todos tus objetivos!|おめでとう！すべて達成したよ！|축하해요! 목표를 모두 이뤘어요!|Все цели достигнуты!|Parabéns, você cumpriu todas as metas!
+Confirm|Konfirmasi|确认|Confirmar|決定|확인|Подтвердить|Confirmar
+Cancel|Batal|取消|Cancelar|キャンセル|취소|Отмена|Cancelar
+Yes|Ya|是|Sí|はい|예|Да|Sim
+No|Tidak|否|No|いいえ|아니요|Нет|Não

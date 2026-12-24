@@ -1,0 +1,15 @@
+Strong winds continue. House repairs took # coin from your wallet, up to a limit of #. Your savings are safe.|Perbaikan rumah menelan {0} koin dari dompet (maks. {1}). Tabungan aman.|从钱包扣了{0}枚金币修屋（最多{1}枚）。存款安全。|Reparar la casa te costó {0} moneda (máximo {1}). Tus ahorros están a salvo.|財布から修理費を{0}枚支払った（上限{1}枚）。貯金は無事。|지갑에서 수리비로 {0}코인을 냈어요(최대 {1}). 예금은 안전해요.|За ремонт взяли {0} мон. из кошелька (до {1}). Сбережения целы.|O reparo custou {0} moeda da carteira (máximo de {1}). A poupança está intacta.
+The bank added # coin to your savings. This one-time bonus is #% of your morning balance, up to # coins.|Bonus {0} koin masuk tabungan, sebesar {1}% saldo pagi (maks. {2} koin).|存款增加{0}枚金币。一次性奖励晨间余额的{1}%，最多{2}枚。|Recibiste {0} moneda. Este bono único es el {1}% del saldo de la mañana, hasta {2} monedas.|貯金に{0}枚追加。朝の残高の{1}%（最大{2}枚）を一度だけ支給。|예금에 {0}코인이 추가됐어요. 아침 잔액의 {1}%를 최대 {2}코인까지 한 번 받아요.|На счёт добавлено {0} мон. Разовый бонус — {1}% утреннего вклада, до {2} мон.|Você ganhou {0} moeda na poupança. Bônus único de {1}% do saldo da manhã, até {2} moedas.
+Available credit is # coin.|Sisa kredit {0} koin.|可用额度为{0}枚。|Crédito disponible de {0} moneda.|利用可能額は{0}枚。|남은 한도는 {0}코인이에요.|Доступно {0} мон.|Crédito disponível de {0} moeda.
+Remaining balance is # coin.|Sisa utang {0} koin.|还欠{0}枚。|Queda {0} moneda por pagar.|残高は{0}枚。|잔액은 {0}코인이에요.|Осталось {0} мон.|Saldo restante de {0} moeda.
+Only # coin left to pay.|Tinggal {0} koin lagi.|只需再付{0}枚。|Solo falta {0} moneda.|あと{0}枚で完済。|{0}코인만 더 내면 돼요.|Осталось всего {0} мон.|Faltam só {0} moeda.
+Move # coin to savings.|Simpan {0} koin.|存入{0}枚金币。|Depositar {0} moneda.|{0}枚を預ける。|{0}코인 입금.|Внести {0} мон. на счёт.|Depositar {0} moeda.
+Move # coin to your wallet.|Tarik {0} koin.|取出{0}枚金币。|Retirar {0} moneda.|{0}枚を引き出す。|{0}코인 출금.|Снять {0} мон. со счёта.|Sacar {0} moeda.
+Pay # coin toward your loan.|Bayar pinjaman {0} koin.|偿还{0}枚金币。|Pagar {0} moneda del préstamo.|{0}枚を返済。|{0}코인 상환.|Погасить {0} мон. долга.|Abater {0} moeda da dívida.
+Paid # coin.|Membayar {0} koin.|已支付{0}枚。|Pagaste {0} moneda.|{0}枚支払った。|{0}코인 지불.|Уплачено {0} мон.|Pagamento de {0} moeda.
+Deposited # coin.|Menyetor {0} koin.|已存入{0}枚。|Depositaste {0} moneda.|{0}枚預けた。|{0}코인 입금.|Внесено {0} мон.|Depósito de {0} moeda.
+Withdrew # coin.|Menarik {0} koin.|已取出{0}枚。|Retiraste {0} moneda.|{0}枚引き出した。|{0}코인 출금.|Снято {0} мон.|Saque de {0} moeda.
+Borrowed # coin.|Meminjam {0} koin.|已借入{0}枚。|Pediste {0} moneda.|{0}枚借りた。|{0}코인 대출.|Взято {0} мон. в кредит.|Empréstimo de {0} moeda.
+Repaid # coin.|Mengembalikan {0} koin.|已偿还{0}枚。|Devolviste {0} moneda.|{0}枚返済した。|{0}코인 상환.|Возвращено {0} мон.|Quitação de {0} moeda.
+# coin due|Tagihan {0} koin|应付{0}枚|Debes {0} moneda|返済額{0}枚|상환액 {0}코인|К оплате {0} мон.|Deve {0} moeda
+# coin overdue|Tunggakan {0} koin|已逾期{0}枚|Vencido por {0} moneda|延滞{0}枚|연체 {0}코인|Просрочено {0} мон.|Em atraso {0} moeda

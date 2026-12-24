@@ -1,0 +1,39 @@
+Repay your bank loan|Lunasi pinjaman bank|偿还银行贷款|Paga al banco|銀行に返済|은행 대출 상환|Верни кредит|Pague o banco
+Pay the loan shark|Bayar rentenir|偿还高利贷|Paga al usurero|高利貸しに返済|사채 갚기|Заплати ростовщику|Pague o agiota
+By the garden fence|Dekat pagar kebun|花园篱笆旁|Junto a la cerca|庭の柵のそば|정원 울타리 옆|У садового забора|Na cerca do jardim
+Board inside home|Papan di rumah|屋内图板|Tablero de casa|家の設計図|집 안 설계도|План в доме|Planta da casa
+Bring a meal to her bedside.|Bawa makanan ke ranjang Ibu.|送饭到床前。|Llévale comida a la cama.|ベッドまで食事を届ける。|침대로 식사를 가져가요.|Принеси еду к кровати.|Leve comida até a cama.
+Give Mom medicine|Beri Ibu obat|给妈妈喂药|Dale medicina a mamá|薬をあげる|엄마 약 챙기기|Дай маме лекарство|Dê remédio à mamãe
+Visit her bedside with medicine.|Bawa obat ke ranjang Ibu.|带药到床前。|Llévale medicina a la cama.|ベッドまで薬を届ける。|침대로 약을 가져가요.|Принеси лекарство к кровати.|Leve o remédio até a cama.
+Earn your first coins|Dapatkan koin pertama|赚第一笔钱|Gana tus primeras monedas|初めての収入|첫 동전 벌기|Заработай первые монеты|Ganhe as primeiras moedas
+Sell supplies or help at the village stall.|Jual barang atau kerja di desa.|卖物资或在村里打工。|Vende recursos o trabaja en la aldea.|村で品物を売るか働こう。|물건을 팔거나 마을에서 일해요.|Продавай товары или работай в деревне.|Venda itens ou trabalhe na vila.
+Take your axe into the woodland.|Bawa kapak ke hutan.|带上斧头进树林。|Lleva el hacha al bosque.|斧を持って森へ。|도끼를 들고 숲으로 가요.|Возьми топор и иди в лес.|Leve o machado à floresta.
+Catch some fish|Tangkap ikan|去钓鱼|Pesca algo|魚を釣る|물고기 잡기|Поймай рыбу|Pesque
+Try your fishing rod at the beach pier.|Memancing di dermaga pantai.|去海边码头钓鱼。|Pesca en el muelle.|海辺の桟橋で釣ろう。|바닷가 부두에서 낚시해요.|Закинь удочку на пирсе.|Pesque no píer da praia.
+Look after yourself|Jaga dirimu|照顾好自己|Cuídate|自分を大切に|건강 챙기기|Береги себя|Cuide de si
+Eat and rest at home.|Makan dan istirahat di rumah.|回家吃饭休息。|Come y descansa en casa.|家で食べて休もう。|집에서 먹고 쉬어요.|Поешь и отдохни дома.|Coma e descanse em casa.
+Have a meal|Makan dulu|吃点东西|Come algo|食事をとる|식사하기|Поешь|Coma algo
+Your bag holds something to eat.|Ada makanan di tas.|背包里有吃的。|Hay comida en tu bolsa.|バッグに食事があるよ。|가방에 먹을 게 있어요.|В сумке есть еда.|Tem comida na bolsa.
+Take a rest|Istirahat|休息一下|Descansa|ひと休み|휴식하기|Отдохни|Descanse
+Sleep in your bed at home.|Tidur di kasurmu di rumah.|回家睡觉。|Duerme en tu cama.|家のベッドで眠ろう。|집 침대에서 자요.|Поспи дома в кровати.|Durma na sua cama.
+Rest on the garden bench.|Istirahat di bangku taman.|坐在花园长椅上休息。|Descansa en el banco del jardín.|庭のベンチで休もう。|정원 벤치에서 쉬어요.|Отдохни на скамье в саду.|Descanse no banco do jardim.
+Check on Mom|Tengok Ibu|看看妈妈|Ve a ver a mamá|お母さんの様子を見る|엄마 살피기|Навести маму|Veja como está a mamãe
+She needs some extra care.|Ibu butuh perhatian lebih.|她需要更多照顾。|Necesita más cuidados.|もっと看病が必要だよ。|돌봄이 더 필요해요.|Ей нужна помощь.|Ela precisa de mais cuidados.
+Bring Mom a meal|Bawa makanan untuk Ibu|给妈妈送饭|Lleva comida a mamá|食事を届ける|엄마 식사 가져가기|Принеси маме еду|Leve comida à mamãe
+Her next meal is due soon.|Sebentar lagi waktunya makan.|快到饭点了。|Ya casi le toca comer.|もうすぐ食事の時間。|곧 식사 시간이에요.|Скоро время еды.|Quase na hora de comer.
+Bring Mom medicine|Bawa obat untuk Ibu|给妈妈送药|Lleva medicina a mamá|薬を届ける|엄마 약 가져가기|Принеси маме лекарство|Leve remédio à mamãe
+Her next dose is due soon.|Sebentar lagi waktunya minum obat.|快到服药时间了。|Pronto le toca otra dosis.|もうすぐ薬の時間。|곧 약 먹을 시간이에요.|Скоро пора принять лекарство.|Está na hora do remédio.
+Upgrade the family home|Perbaiki rumah keluarga|修缮家园|Mejora la casa|家の修理|우리 집 수리하기|Улучши дом|Melhore a casa
+A safer home|Rumah lebih aman|更安全的家|Un hogar seguro|安全な家|안전한 집|Надёжный дом|Um lar seguro
+Save for treatment at the village clinic.|Tabung untuk berobat di klinik.|攒钱去村里的诊所治病。|Ahorra para el tratamiento.|診療所の費用を貯めよう。|진료소 치료비를 모아요.|Копи на лечение в клинике.|Poupe para o tratamento.
+In bag|Di tas|背包内|En la bolsa|バッグ内|가방 속|В сумке|Na bolsa
+Bag full|Tas penuh|背包已满|Bolsa llena|バッグ満杯|가방 가득 참|Сумка полна|Bolsa cheia
+slots|slot|格|espacios|枠|칸|ячеек|espaços
+You have # fish, and # wood.|Kamu punya {0} ikan dan {1} kayu.|你有鱼 {0} 条，木材 {1} 份。|Tienes {0} de pescado y {1} de madera.|魚{0}匹、木材{1}個。|생선 {0}개, 목재 {1}개 보유.|Рыба: {0}, дрова: {1}.|Peixe: {0}, madeira: {1}.
+What do you want, kid?|Mau apa, Nak?|小鬼，想干吗？|¿Qué quieres, peque?|何の用だ、ちび？|무슨 일이지, 꼬마?|Чего тебе, малыш?|O que quer, criança?
+We're square, kid. Keep it that way.|Lunas, Nak. Jangan utang lagi.|两清了，小鬼。别再欠钱了。|Estamos en paz. Que siga así.|これで貸し借りなしだ。|이제 다 갚았군. 잘해라.|Мы в расчёте. Так и держи.|Estamos quites. Continue assim.
+Every day you stall, kiddo, your tab grows #%. Pay up!|Tiap hari utangmu naik {0}%. Bayar!|小鬼，每拖一天，欠款就涨 {0}%。快还钱！|Cada día que tardes la deuda sube un {0} %. ¡Paga!|毎日{0}%ずつ増えるぞ。早く払え！|하루마다 빚이 {0}%씩 늘어난다. 갚아!|Каждый день долг растёт на {0}%. Плати!|A dívida sobe {0}% ao dia. Pague logo!
+You owe me #, kiddo. Pay it all at once or things get dicey.|Utangmu {0}. Lunasi sekarang atau celaka.|你欠我 {0}。赶快一次还清！|Me debes {0}. Págalo todo de una vez.|借金は{0}だ。一括で返せ！|빚은 {0}이다. 한 번에 다 갚아!|Твой долг — {0}. Верни всё сразу!|Você me deve {0}. Pague tudo de uma vez!
+Mortgage paid in full. The house is yours.|KPR lunas. Rumah milikmu.|房贷已还清。房子是你的了。|Hipoteca pagada. La casa es tuya.|完済したよ。家は君のものだ。|대출을 다 갚았어요. 내 집이에요.|Ипотека погашена. Дом твой.|Hipoteca quitada. A casa é sua.
+Mom recovers and takes care of herself.|Ibu sembuh dan bisa mandiri.|妈妈康复后可以照顾自己。|Mamá se recupera y se cuida sola.|お母さんが治り、看病が不要になる。|엄마가 회복해 스스로 지낼 수 있어요.|Мама поправится и станет самостоятельной.|A mamãe se recupera e se cuida sozinha.
+I'm feeling so much better. Thank you for looking after me.|Ibu sudah lebih sehat. Terima kasih sudah merawat Ibu.|我好多了。谢谢你照顾我。|Me siento mucho mejor. Gracias por cuidarme.|もう元気だよ。看病してくれてありがとう。|훨씬 나아졌어. 돌봐 줘서 고마워.|Мне гораздо лучше. Спасибо за заботу.|Estou muito melhor. Obrigada por cuidar de mim.

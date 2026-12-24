@@ -1,0 +1,99 @@
+Stats|Status|状态|Estado|ステータス|상태|Статус|Estado
+Health|Kesehatan|健康|Salud|健康|건강|Здоровье|Saúde
+Hunger|Kenyang|饱腹|Hambre|満腹度|포만감|Сытость|Fome
+Energy|Tenaga|体力|Energía|体力|기력|Энергия|Energia
+Healthy and independent|Sehat dan mandiri|健康且能自理|Sana e independiente|元気に自立|건강하고 독립적|Здорова и самостоятельна|Saudável e independente
+Meal|Makan|餐食|Comida|食事|식사|Еда|Comida
+Medicine|Obat|药品|Medicina|薬|약|Лекарство|Remédio
+Day #|Hari {0}|第{0}天|Día {0}|{0}日目|{0}일차|День {0}|Dia {0}
+Day|Hari|天|Día|日|일|День|Dia
+Savings|Saldo|存款|Ahorro|貯金|저축|Вклад|Saldo
+To do list|Daftar tugas|待办事项|Tareas|やること|할 일|Задачи|Tarefas
+Bag|Tas|背包|Bolsa|バッグ|가방|Сумка|Bolsa
+Chest|Peti|储物箱|Cofre|収納箱|보관함|Сундук|Baú
+The family home|Rumah keluarga|我们的家|Hogar familiar|家族の家|우리 집|Наш дом|Casa da família
+The coast|Pesisir|海岸|La costa|海岸|해안|Берег|Litoral
+The woodland|Hutan|林地|El bosque|森|숲|Лес|Bosque
+The village|Desa|村庄|La aldea|村|마을|Деревня|Vila
+The beach|Pantai|海滩|La playa|浜辺|해변|Пляж|Praia
+The forest|Hutan|森林|El bosque|森|숲|Лес|Floresta
+The town|Kota|小镇|El pueblo|町|마을|Городок|Cidade
+Our home|Rumah kita|我们的家|Nuestro hogar|わが家|우리 집|Наш дом|Nosso lar
+Adequate|Layak|宜居|Adecuada|快適|양호|В порядке|Adequada
+Inadequate|Tak layak|破旧|En ruinas|老朽化|낡음|Ветхий|Precária
+Substandard|Kurang layak|待修缮|Por reparar|修理中|수리 중|Требует ремонта|Em obras
+Wood|Kayu|木材|Madera|木材|목재|Дрова|Madeira
+Fish|Ikan|鱼|Pescado|魚|생선|Рыба|Peixe
+Meals|Makanan|餐食|Comidas|食事|식사|Еда|Refeições
+Chop|Tebang|砍木头|Talar|木を切る|나무 베기|Рубить|Cortar
+Chop wood|Tebang kayu|砍木头|Talar|木を切る|나무 베기|Рубить дрова|Cortar madeira
+Go fishing|Memancing|钓鱼|Pescar|釣りをする|낚시하기|Ловить рыбу|Pescar
+Enter home|Masuk rumah|进屋|Entrar en casa|家に入る|집에 들어가기|Войти в дом|Entrar em casa
+Go outside|Keluar|出门|Salir|外へ出る|밖으로 나가기|Выйти|Sair
+Enter bank|Masuk bank|进入银行|Entrar al banco|銀行に入る|은행 들어가기|Войти в банк|Entrar no banco
+Leave bank|Keluar bank|离开银行|Salir del banco|銀行を出る|은행 나가기|Выйти из банка|Sair do banco
+Talk to the bank teller|Bicara dengan teller|与柜员交谈|Hablar con el cajero|窓口で話す|은행원과 대화하기|К сотруднику банка|Falar com o caixa
+Talk to Loan Shark|Bicara dengan rentenir|与放贷人交谈|Hablar con el usurero|高利貸しと話す|사채업자와 대화하기|Поговорить с ростовщиком|Falar com o agiota
+Care for Mom|Rawat Ibu|照顾妈妈|Cuidar a mamá|看病する|엄마 돌보기|Помочь маме|Cuidar da mamãe
+Rest|Istirahat|休息|Descansar|休む|쉬기|Отдохнуть|Descansar
+Sleep|Tidur|睡觉|Dormir|眠る|자기|Спать|Dormir
+Cook a meal|Masak makanan|做饭|Cocinar|料理する|요리하기|Приготовить еду|Cozinhar
+Open Chest|Buka peti|打开储物箱|Abrir cofre|収納箱を開く|보관함 열기|Открыть сундук|Abrir baú
+Improve our home|Perbaiki rumah|修缮房屋|Mejorar la casa|家を直す|집 수리하기|Улучшить дом|Melhorar a casa
+Market stall|Kios pasar|市场摊位|Puesto del mercado|市場の店|시장 노점|Торговая лавка|Banca do mercado
+Market|Pasar|市场|Mercado|市場|시장|Рынок|Mercado
+Clinic|Klinik|诊所|Clínica|診療所|진료소|Клиника|Clínica
+Workshop|Bengkel|工坊|Taller|工房|작업장|Мастерская|Oficina
+Bank|Bank|银行|Banco|銀行|은행|Банк|Banco
+Loan shark|Rentenir|放贷人|Usurero|高利貸し|사채업자|Ростовщик|Agiota
+Mortgage|KPR|房贷|Hipoteca|住宅ローン|주택 대출|Ипотека|Hipoteca
+Open daily|Buka tiap hari|每天营业|Abierto a diario|毎日営業|매일 영업|Ежедневно|Todos os dias
+Closed|Tutup|休息|Cerrado|閉店|닫힘|Закрыто|Fechado
+Opens|Buka|开门|Abre|開店|영업 시작|Открытие|Abre
+Holiday|Libur|假日|Festivo|休日|휴일|Выходной|Feriado
+Enter|Masuk|进入|Entrar|入る|들어가기|Войти|Entrar
+Eat a meal?|Mau makan?|吃一份餐食吗？|¿Comer algo?|食べる？|식사할까요?|Поесть?|Comer agora?
+The Town Merchant|Pedagang kota|小镇商人|Comerciante|町の商人|마을 상인|Торговец|Comerciante
+Town Clinic|Klinik kota|小镇诊所|Clínica local|町の診療所|마을 진료소|Клиника|Clínica local
+An Honest Day's Work|Kerja seharian|辛勤工作|Un día de trabajo|今日の仕事|오늘의 일감|Рабочий день|Dia de trabalho
+Tool Upgrades|Peningkatan alat|升级工具|Mejoras|道具の強化|도구 강화|Улучшения|Melhorias
+The Kitchen|Dapur|厨房|Cocina|台所|부엌|Кухня|Cozinha
+Sleep until morning?|Tidur sampai pagi?|睡到早晨吗？|¿Dormir hasta mañana?|朝まで眠る？|아침까지 잘까요?|Спать до утра?|Dormir até amanhã?
+Feed Mom|Beri Ibu makan|给妈妈喂饭|Dar de comer a mamá|食事をあげる|엄마 식사 챙기기|Покормить маму|Alimentar a mamãe
+Medicate Mom|Beri Ibu obat|给妈妈喂药|Dar medicina a mamá|薬をあげる|엄마 약 챙기기|Дать лекарство|Dar remédio à mamãe
+Treat Mom|Obati Ibu|治疗妈妈|Tratar a mamá|治療する|엄마 치료|Лечить маму|Tratar a mamãe
+Buy|Beli|购买|Comprar|買う|구매|Купить|Comprar
+Sell|Jual|出售|Vender|売る|판매|Продать|Vender
+Eat|Makan|吃饭|Comer|食べる|먹기|Поесть|Comer
+Cook|Masak|烹饪|Cocinar|料理|요리|Готовить|Cozinhar
+Fully repaired|Selesai diperbaiki|已修好|Reparada|修理完了|수리 완료|Всё починено|Reparada
+Repair|Perbaiki|修理|Reparar|修理|수리|Ремонт|Reparar
+Upgrade|Tingkatkan|升级|Mejorar|強化|강화|Улучшить|Melhorar
+Start shift|Mulai kerja|开始工作|Iniciar turno|働く|근무 시작|Начать смену|Iniciar turno
+Work a shift|Bekerja|打一份工|Trabajar un turno|仕事をする|일하기|Отработать смену|Trabalhar um turno
+Upgrade tools|Tingkatkan alat|升级工具|Mejorar herramientas|道具を強化|도구 강화|Улучшить инструменты|Melhorar ferramentas
+Stove|Kompor|炉灶|Estufa|かまど|화덕|Печь|Fogão
+Fishing Rod|Pancing|鱼竿|Caña de pescar|釣り竿|낚싯대|Удочка|Vara de pesca
+Axe|Kapak|斧头|Hacha|斧|도끼|Топор|Machado
+Open savings account|Buka tabungan|开立储蓄账户|Abrir cuenta de ahorro|口座を開く|예금 계좌 개설|Открыть вклад|Abrir poupança
+Sign up for a credit card|Ajukan kartu kredit|申请信用卡|Solicitar tarjeta de crédito|カードを申し込む|신용카드 신청|Оформить кредитку|Solicitar cartão de crédito
+Deposit|Setor|存款|Depositar|預ける|입금|Внести|Depositar
+Withdraw|Tarik|取款|Retirar|引き出す|출금|Снять|Sacar
+Borrow|Pinjam|借款|Pedir préstamo|借りる|대출|Занять|Pedir empréstimo
+Repay|Bayar|还款|Devolver|返済|상환|Вернуть|Pagar
+Pay off|Lunasi|还清|Liquidar|完済|전액 상환|Погасить|Quitar
+Pay in full|Lunasi|全额偿还|Pagar todo|全額返済|전액 상환|Погасить всё|Quitar tudo
+Pay #|Bayar {0}|支付 {0}|Pagar {0}|{0}支払う|{0} 지불|Внести {0}|Pagar {0}
+Owed|Utang|欠款|Deuda|借金|빚|Долг|Dívida
+Wallet|Dompet|钱包|Cartera|財布|지갑|Кошелёк|Carteira
+Preview|Pratinjau|预览|Vista previa|完成予想|미리 보기|Вид|Prévia
+Quantity|Jumlah|数量|Cantidad|数量|수량|Количество|Quantidade
+Amount|Jumlah|金额|Importe|金額|금액|Сумма|Valor
+Total|Total|总计|Total|合計|합계|Итого|Total
+Coin|Koin|金币|Moneda|コイン|동전|Монета|Moeda
+min|mnt|分钟|min|分|분|мин|min
+due|saatnya|到期|vence|期限|기한|срок|vence
+overdue|terlambat|逾期|vencido|延滞|연체|просрочено|atrasado
+left today|tersisa hari ini|今日剩余|hoy|残り|오늘 남음|осталось сегодня|hoje
+Banned|Dilarang|禁止|Prohibido|禁止|금지|Запрещено|Proibido
+No shifts|Tak ada kerja|无班次|Sin turnos|仕事なし|근무 없음|Нет смен|Sem turnos
