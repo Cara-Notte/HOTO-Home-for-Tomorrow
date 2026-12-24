@@ -1,0 +1,22 @@
+{
+  "id": "hoto-home-for-tomorrow",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "engine": "Unity WebGL",
+  "orientation": "portrait",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "defaultLanguage": "en",
+  "fallbackLanguage": "en",
+  "config": "asset-config.json",
+  "schema": "config.schema.json",
+  "topics": [
+    "budgeting",
+    "savings",
+    "banking"
+  ],
+  "ageMin": 15,
+  "status": "local-preview"
+}

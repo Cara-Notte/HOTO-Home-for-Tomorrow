@@ -1,0 +1,15 @@
+@font-face{font-family:Manrope;src:url(../assets/manrope.woff2);font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}
+main{-webkit-user-select:none;user-select:none}
+[hidden]{display:none!important}
+body{margin:0;background:#122e27;color:#ffe8b7;font:650 16px/1.45 Manrope,sans-serif;overflow:hidden;overscroll-behavior:none}
+main,#loading{position:fixed;inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);display:flex;flex-direction:column}
+#unity-canvas{width:100%;height:100%;min-height:0;display:block;touch-action:none;outline:none;background:#152d20}
+#loading{background:radial-gradient(ellipse at 50% 18%,#38705c,#102b24);justify-content:center;align-items:center;text-align:center}
+.cover{width:min(90vw,430px);padding:32px 20px;border-block:1px solid #d6aa62}
+h1{font-size:clamp(44px,11vw,80px);line-height:1;letter-spacing:-.06em;margin:0;text-shadow:0 4px #102a21}
+p{margin:8px 0 16px}
+progress{width:86%;height:16px;accent-color:#f5bc68}
+button{font:inherit;font-weight:800;min-width:56px;min-height:56px;padding:6px 10px;color:#153e30;border:2px solid #cca466;border-radius:10px;background:#fff0cc;cursor:pointer;touch-action:manipulation}
+button:active{background:#efbb62}
+button:focus-visible{outline:3px solid #f57928;outline-offset:-4px}

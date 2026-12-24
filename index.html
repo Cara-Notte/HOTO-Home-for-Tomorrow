@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173e34">
+<title>HOTO: Home for Tomorrow</title>
+<meta name="description" content="A cozy pixel-art survival game about keeping a family together. Play it in your browser.">
+<meta property="og:title" content="HOTO: Home for Tomorrow">
+<meta property="og:description" content="A cozy pixel-art survival game about keeping a family together.">
+<meta property="og:image" content="https://raw.githubusercontent.com/Cara-Notte/hoto-home-for-tomorrow/main/docs/screenshots/menu.png">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="preload" as="fetch" href="Build/engine-start.wasm?v=c1cad67e30d13312" crossorigin>
+<link rel="preload" as="fetch" href="Build/engine-relay.bin?v=f2568b65583275e2" crossorigin>
+<link rel="preload" as="fetch" href="Build/SaverUnity.data.json" crossorigin>
+<link rel="preload" as="fetch" href="src/catalog.json" crossorigin fetchpriority="high">
+<link rel="preload" as="script" href="Build/SaverUnity.loader.js">
+<link rel="preload" as="script" href="Build/SaverUnity.framework.js">
+<link rel="preload" as="image" href="assets/journal/title_diary.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/journal/diary_page.webp" fetchpriority="high">
+<link rel="preload" as="font" href="assets/manrope.woff2" crossorigin>
+<link rel="stylesheet" href="src/screen.css">
+<link rel="stylesheet" href="src/journal.css">
+<script src="src/preview.js"></script>
+<script defer src="src/stream.js"></script>
+<script defer src="src/engine.js"></script>
+<script defer src="src/journal.js"></script>
+<script defer src="src/host.js"></script>
+</head>
+<body>
+<main>
+  <canvas id="unity-canvas" tabindex="0"></canvas>
+</main>
+<section id="journal" hidden></section>
+<section id="loading">
+  <div class="cover">
+    <h1></h1>
+    <p id="sub"></p>
+    <progress max="1" value="0"></progress>
+    <p id="status" role="status"></p>
+    <button id="retry" hidden></button>
+  </div>
+</section>
+</body>
+</html>
