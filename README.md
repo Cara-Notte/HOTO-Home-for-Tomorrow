@@ -30,11 +30,9 @@ The Windows and Android downloads are on the [Releases page](../../releases/late
 
 | | |
 | --- | --- |
-| ![The repaired cottage on a sunny morning](docs/screenshots/cottage.png)<br>Your cottage, fully repaired | ![Home in the evening, with the fire lit](docs/screenshots/home.png)<br>Evenings by the fire |
-| ![The beach and pier](docs/screenshots/beach.png)<br>The beach, where you fish | ![The edge of the forest](docs/screenshots/forest.png)<br>The forest, full of wildlife |
-| ![The town market in the afternoon](docs/screenshots/market.png)<br>The town market | ![The town at sunset](docs/screenshots/town.png)<br>Sunset over the shops |
-| ![The beach at night with an owl and fireflies](docs/screenshots/beachnight.png)<br>Fireflies and an owl at night | ![The cottage by moonlight](docs/screenshots/villagenight.png)<br>Home by moonlight |
-| ![Choosing a character](docs/screenshots/choice.png)<br>Choose who you play | ![A winning ending](docs/screenshots/victory.png)<br>One of the endings |
+| ![Home in the evening, with Mom in bed and the fire lit](docs/screenshots/home.png)<br>Evenings at home with Mom | ![An illustration of the girl holding a hammer at sunrise](docs/screenshots/story.png)<br>The illustrated opening story |
+| ![The repaired cottage on a sunny morning](docs/screenshots/cottage.png)<br>A sunny morning at the repaired cottage | ![The market stall in the rain](docs/screenshots/rainmarket.png)<br>A rainy day at the market |
+| ![Leaves and gusts of wind in the forest](docs/screenshots/windforest.png)<br>A windy walk through the forest | ![The coast at night, with an owl and fireflies](docs/screenshots/beachnight.png)<br>Night on the coast, with an owl and fireflies |
 
 On a phone:
 
